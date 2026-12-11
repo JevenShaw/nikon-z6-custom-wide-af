@@ -1,0 +1,616 @@
+{
+  "scope": "All absolute native references in upstream wide_area_af_z7.S, including one comment-only frame assembler address",
+  "source_sha256": "aa649893d57d125748280d89eb30b7a60971b52917742d3998709ad81721d72b",
+  "reference_count": 38,
+  "all_references_covered": true,
+  "mappings": [
+    {
+      "z7": "0x100731c1",
+      "z6": "0x10073045",
+      "type": "code",
+      "source_lines": [
+        11
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        26,
+        26
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10073d03",
+      "z6": "0x10073b87",
+      "type": "code",
+      "source_lines": [
+        142
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        24,
+        24
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10073d1f",
+      "z6": "0x10073ba3",
+      "type": "code",
+      "source_lines": [
+        140
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        24,
+        24
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10073f9b",
+      "z6": "0x10073e1f",
+      "type": "code",
+      "source_lines": [
+        123
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        29,
+        29
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100b734f",
+      "z6": "0x100b759f",
+      "type": "code",
+      "source_lines": [
+        178
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        20,
+        20
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100b7353",
+      "z6": "0x100b75a3",
+      "type": "code",
+      "source_lines": [
+        180
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        19,
+        19
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100b8dc7",
+      "z6": "0x100b9017",
+      "type": "code",
+      "source_lines": [
+        13
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        25,
+        25
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100b8f17",
+      "z6": "0x100b9167",
+      "type": "code",
+      "source_lines": [
+        164
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        25,
+        25
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100bb247",
+      "z6": "0x100bb497",
+      "type": "code",
+      "source_lines": [
+        201
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        26,
+        26
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100bb25b",
+      "z6": "0x100bb4ab",
+      "type": "code",
+      "source_lines": [
+        199
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        25,
+        25
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100bb2bd",
+      "z6": "0x100bb50d",
+      "type": "code",
+      "source_lines": [
+        219
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        23,
+        23
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x100bb315",
+      "z6": "0x100bb565",
+      "type": "code",
+      "source_lines": [
+        217
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        26,
+        26
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10163abd",
+      "z6": "0x10163f25",
+      "type": "code",
+      "source_lines": [
+        8
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        25,
+        25
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10163ce1",
+      "z6": "0x10164149",
+      "type": "code",
+      "source_lines": [
+        9
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        26,
+        26
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10169dc7",
+      "z6": "0x1016a327",
+      "type": "code",
+      "source_lines": [
+        10
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        23,
+        23
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10169e63",
+      "z6": "0x1016a3c3",
+      "type": "code",
+      "source_lines": [
+        289
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        26,
+        26
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x1016a031",
+      "z6": "0x1016a591",
+      "type": "code",
+      "source_lines": [
+        281,
+        285
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        23,
+        23
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x1016a0b3",
+      "z6": "0x1016a613",
+      "type": "code",
+      "source_lines": [
+        234
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 30,
+      "window_scope": "unconditional branch over literal pool",
+      "instruction_counts": [
+        10,
+        10
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x1016b160",
+      "z6": "0x1016b6c0",
+      "type": "code",
+      "source_lines": [
+        25
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 40,
+      "window_scope": "entry branches over embedded literal pool",
+      "instruction_counts": [
+        13,
+        13
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x1016b28b",
+      "z6": "0x1016b7eb",
+      "type": "code",
+      "source_lines": [
+        249
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        19,
+        19
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x1016e025",
+      "z6": "0x1016e5a7",
+      "type": "code",
+      "source_lines": [
+        320
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        27,
+        27
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x1016e029",
+      "z6": "0x1016e5ab",
+      "type": "code",
+      "source_lines": [
+        315
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        27,
+        27
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10170a81",
+      "z6": "0x10170f2d",
+      "type": "code",
+      "source_lines": [
+        411
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        23,
+        23
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x101e9219",
+      "z6": "0x101eb01d",
+      "type": "code",
+      "source_lines": [
+        12
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        27,
+        27
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10365543",
+      "z6": "0x10367b27",
+      "type": "code",
+      "source_lines": [
+        16
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        25,
+        25
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10365d7f",
+      "z6": "0x10368363",
+      "type": "code",
+      "source_lines": [
+        360
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        30,
+        30
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10365d91",
+      "z6": "0x10368375",
+      "type": "code",
+      "source_lines": [
+        362
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        30,
+        30
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x103662a7",
+      "z6": "0x1036888b",
+      "type": "code",
+      "source_lines": [
+        338
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        29,
+        29
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x103662c5",
+      "z6": "0x103688a9",
+      "type": "code",
+      "source_lines": [
+        340
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        29,
+        29
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x10436a31",
+      "z6": "0x104394ed",
+      "type": "code",
+      "source_lines": [
+        401
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 30,
+      "window_scope": "function ends before literal pool",
+      "instruction_counts": [
+        13,
+        13
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x104641f1",
+      "z6": "0x10465d59",
+      "type": "code",
+      "source_lines": [
+        17
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        24,
+        24
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x1048895b",
+      "z6": "0x1048b53b",
+      "type": "code",
+      "source_lines": [
+        18
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        22,
+        22
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0x105245d5",
+      "z6": "0x105282c5",
+      "type": "code",
+      "source_lines": [
+        19
+      ],
+      "thumb_bit_preserved": true,
+      "window_bytes": 64,
+      "window_scope": "64-byte instruction neighborhood",
+      "instruction_counts": [
+        27,
+        27
+      ],
+      "normalized_equal": true,
+      "ratio": 1.0
+    },
+    {
+      "z7": "0xa181b7d8",
+      "z6": "0xc181b7d8",
+      "type": "ram",
+      "source_lines": [
+        15
+      ],
+      "validation": "paired PC literals and/or original property table; see domain evidence"
+    },
+    {
+      "z7": "0xa236960c",
+      "z6": "0xc235318c",
+      "type": "ram",
+      "source_lines": [
+        256
+      ],
+      "validation": "paired PC literals and/or original property table; see domain evidence"
+    },
+    {
+      "z7": "0xa24f1784",
+      "z6": "0xc24dc334",
+      "type": "ram",
+      "source_lines": [
+        7
+      ],
+      "validation": "paired PC literals and/or original property table; see domain evidence"
+    },
+    {
+      "z7": "0xa24f3d60",
+      "z6": "0xc24de910",
+      "type": "ram",
+      "source_lines": [
+        6
+      ],
+      "validation": "paired PC literals and/or original property table; see domain evidence"
+    },
+    {
+      "z7": "0xa255b0c4",
+      "z6": "0xc252ada0",
+      "type": "ram",
+      "source_lines": [
+        14
+      ],
+      "validation": "paired PC literals and/or original property table; see domain evidence"
+    }
+  ],
+  "not_a_patch": true
+}

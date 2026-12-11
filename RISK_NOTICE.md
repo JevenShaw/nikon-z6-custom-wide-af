@@ -1,0 +1,54 @@
+# EXPERIMENTAL CAMERA FIRMWARE: USE ENTIRELY AT YOUR OWN RISK
+
+**BUILDING OR INSTALLING MODIFIED FIRMWARE CAN PERMANENTLY BRICK YOUR CAMERA,
+CORRUPT ITS FIRMWARE OR SETTINGS, DESTROY DATA, AND REQUIRE PAID SERVICE OR
+REPLACEMENT. THERE IS NO VERIFIED EMERGENCY RECOVERY PROCEDURE FOR THIS Z6 LAB.**
+
+Only proceed if you accept the possible loss of the camera and its contents.
+A successful installation on someone else's camera, emulator tests, checksums,
+or a copy of Nikon's original update does not guarantee a safe installation,
+reliable operation, or recovery of your camera.
+
+## No warranty or responsibility for damage
+
+This independent research software, documentation, tools, modifications and any
+locally generated firmware are provided **AS IS**, without warranty of any kind,
+express or implied, including warranties of merchantability, fitness for a
+particular purpose, noninfringement, compatibility, safe installation or recovery.
+You assume all risks associated with building, copying, installing and using them.
+
+**TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, THE AUTHORS, CONTRIBUTORS,
+MAINTAINERS AND DISTRIBUTORS DISCLAIM LIABILITY FOR ANY CLAIM, DAMAGE, COST OR
+LOSS ARISING FROM THIS PROJECT OR ITS USE.** This includes failed or incorrect
+flashes; a bricked, damaged or unusable camera; lost or corrupted photographs,
+video, firmware, calibration or settings; downtime and lost income; and repair,
+reprogramming, data-recovery or replacement expenses. This applies regardless
+of the asserted basis of liability, including contract, tort or negligence,
+and even if the possibility of such losses was known.
+
+Nothing in this notice excludes liability that cannot lawfully be excluded.
+This notice supplements the applicable component licenses; it does not replace
+their terms or promise that a disclaimer is enforceable in every jurisdiction.
+
+## Narrow experimental scope
+
+This release targets the **original Nikon Z6 (Gen 1), firmware C 3.80, without
+the paid RAW-video upgrade**. Compatibility is strictly limited to that exact
+model and firmware version.
+
+Do not equate a clean checksum with safe firmware. Do not interrupt an update
+already running. Use a fully charged battery and either a native Nikon Z lens
+or no lens attached (do not flash with third-party lenses or adapters). This
+project makes no promise of manufacturer service or warranty coverage.
+
+## Independent work and third-party rights
+
+This is an independent, modified research release. It is **not an official Nikon
+or Wonder Lantern release**, and it is not affiliated with or endorsed by Nikon
+or upstream maintainers. Nikon and other names remain their owners' trademarks.
+Upstream copyright and license notices remain in the `licenses/` directory.
+
+The public release contains source code, patch metadata, and local patching
+instructions — **not Nikon's full firmware**. Obtain the matching official
+firmware yourself from Nikon's Download Center. Project licenses do not grant
+rights to redistribute Nikon firmware, resources, keys, or dumps.

@@ -1,0 +1,229 @@
+{
+  "project": "Nikon Z6 (Gen 1) C 3.80 Wide-Area AF (L) Subject Detection",
+  "build_mode": "direct-resident-in-place",
+  "model": "Nikon Z6",
+  "firmware_version": "C 3.80",
+  "install_filename": "EG162080.BIN",
+  "stock_container_sha256": "ff978ffdf77c58c0b861a06e16d432d5886969f3cdd05d62f6c8e82e8a4cea54",
+  "stock_eg_sha256": "1e6348d58750e67372d0a8e363932c57ee9c04d0eb8f62803bcd19812df0d25c",
+  "stock_eg_size": 33502842,
+  "patched_eg_sha256": "ae14b31ed841bc551e0e462e0f64f8493ba659218c5fbbdbefdd72b364291ba7",
+  "patched_eg_size": 33502842,
+  "patched_main_sha256": "8493d6c55f3d09fe6b7c11fc33b17304084effa941599eb7b167c40b9cf6e313",
+  "patched_eg_crc16_xmodem": "bd86",
+  "patched_eg_crc16_remainder": 0,
+  "reverse_recovery_verified": true,
+  "adapter_source": "phase3\\src\\wide_area_af_z6.S",
+  "adapter_source_sha256": "06c7f7f2a1f7c57a89a119261ae4f68085247fcc7ded1f2bbb9ba13de8085b7a",
+  "code_cave": {
+    "base": "0x1002e020",
+    "limit": "0x1002e9c0",
+    "used_bytes": 1276,
+    "free_bytes": 1188,
+    "adapter_sha256": "18ba081ed6216f073780aca6a4e8472f7f6d20ab20f12d01f3783b1f21bd285c"
+  },
+  "symbols": {
+    "af_append_outline": "0x1002e354",
+    "af_display_mode": "0x1002e2b8",
+    "af_display_position": "0x1002e2e0",
+    "af_display_subject": "0x1002e3e4",
+    "af_draw_wide_outline": "0x1002e308",
+    "af_find_subject_in_roi": "0x1002e460",
+    "af_frame_job": "0x1002e1c0",
+    "af_preview_job": "0x1002e1a0",
+    "af_publish_subject": "0x1002e248",
+    "af_select_subject": "0x1002e1e4",
+    "af_subject_inside_roi": "0x1002e490",
+    "af_validate_roi": "0x1002e4ba",
+    "cv_keep_wide_subject": "0x1002e138",
+    "cv_route_wide_subject": "0x1002e170",
+    "cv_submit_wide_roi": "0x1002e020",
+    "cv_wide_animal_stage": "0x1002e0c0",
+    "cv_wide_detection_window": "0x1002e0e4",
+    "cv_wide_video_window": "0x1002e110",
+    "wide_subject_enabled": "0x1002e442"
+  },
+  "hooks": [
+    {
+      "name": "cv_wide_animal_stage",
+      "address": "0x10073b82",
+      "offset": "0x53b82",
+      "size": 4,
+      "target": "0x1002e0c0",
+      "expected_hex": "06280dd0",
+      "replacement_hex": "baf79dba",
+      "disasm": [
+        "b.w #0x1002e0c0"
+      ]
+    },
+    {
+      "name": "cv_submit_wide_roi",
+      "address": "0x10073e1a",
+      "offset": "0x53e1a",
+      "size": 4,
+      "target": "0x1002e020",
+      "expected_hex": "77f1fff8",
+      "replacement_hex": "baf701b9",
+      "disasm": [
+        "b.w #0x1002e020"
+      ]
+    },
+    {
+      "name": "cv_wide_video_window",
+      "address": "0x100b759a",
+      "offset": "0x9759a",
+      "size": 4,
+      "target": "0x1002e110",
+      "expected_hex": "062901d1",
+      "replacement_hex": "76f7b9bd",
+      "disasm": [
+        "b.w #0x1002e110"
+      ]
+    },
+    {
+      "name": "cv_wide_detection_window",
+      "address": "0x100b9162",
+      "offset": "0x99162",
+      "size": 4,
+      "target": "0x1002e0e4",
+      "expected_hex": "fff758ff",
+      "replacement_hex": "74f7bfbf",
+      "disasm": [
+        "b.w #0x1002e0e4"
+      ]
+    },
+    {
+      "name": "cv_keep_wide_subject",
+      "address": "0x100bb492",
+      "offset": "0x9b492",
+      "size": 4,
+      "target": "0x1002e138",
+      "expected_hex": "062d09d0",
+      "replacement_hex": "72f751be",
+      "disasm": [
+        "b.w #0x1002e138"
+      ]
+    },
+    {
+      "name": "cv_route_wide_subject",
+      "address": "0x100bb560",
+      "offset": "0x9b560",
+      "size": 4,
+      "target": "0x1002e170",
+      "expected_hex": "0628d3d1",
+      "replacement_hex": "72f706be",
+      "disasm": [
+        "b.w #0x1002e170"
+      ]
+    },
+    {
+      "name": "af_select_subject",
+      "address": "0x1016a3b6",
+      "offset": "0x14a3b6",
+      "size": 12,
+      "target": "0x1002e1e4",
+      "expected_hex": "96f82000dff880a24ff0010b",
+      "replacement_hex": "c3f615bf00bf00bf00bf00bf",
+      "disasm": [
+        "b.w #0x1002e1e4",
+        "nop",
+        "nop",
+        "nop",
+        "nop"
+      ]
+    },
+    {
+      "name": "af_preview_job",
+      "address": "0x1016a606",
+      "offset": "0x14a606",
+      "size": 12,
+      "target": "0x1002e1a0",
+      "expected_hex": "04f1800000210646fff78afe",
+      "replacement_hex": "c3f6cbbd00bf00bf00bf00bf",
+      "disasm": [
+        "b.w #0x1002e1a0",
+        "nop",
+        "nop",
+        "nop",
+        "nop"
+      ]
+    },
+    {
+      "name": "af_frame_job",
+      "address": "0x1016b7dc",
+      "offset": "0x14b7dc",
+      "size": 14,
+      "target": "0x1002e1c0",
+      "expected_hex": "286842f6701101444046fef79efd",
+      "replacement_hex": "c2f6f0bc00bf00bf00bf00bf00bf",
+      "disasm": [
+        "b.w #0x1002e1c0",
+        "nop",
+        "nop",
+        "nop",
+        "nop",
+        "nop"
+      ]
+    },
+    {
+      "name": "af_publish_subject",
+      "address": "0x1016e59c",
+      "offset": "0x14e59c",
+      "size": 10,
+      "target": "0x1002e248",
+      "expected_hex": "062804d0032169700020",
+      "replacement_hex": "bff654be00bf00bf00bf",
+      "disasm": [
+        "b.w #0x1002e248",
+        "nop",
+        "nop",
+        "nop"
+      ]
+    },
+    {
+      "name": "af_display_position",
+      "address": "0x10368358",
+      "offset": "0x348358",
+      "size": 10,
+      "target": "0x1002e2e0",
+      "expected_hex": "e16e91f84430062b08d0",
+      "replacement_hex": "c5f4c2bf00bf00bf00bf",
+      "disasm": [
+        "b.w #0x1002e2e0",
+        "nop",
+        "nop",
+        "nop"
+      ]
+    },
+    {
+      "name": "af_display_mode",
+      "address": "0x10368880",
+      "offset": "0x348880",
+      "size": 10,
+      "target": "0x1002e2b8",
+      "expected_hex": "70b590f8441000240729",
+      "replacement_hex": "c5f41abd00bf00bf00bf",
+      "disasm": [
+        "b.w #0x1002e2b8",
+        "nop",
+        "nop",
+        "nop"
+      ]
+    },
+    {
+      "name": "af_draw_wide_outline",
+      "address": "0x104394e0",
+      "offset": "0x4194e0",
+      "size": 10,
+      "target": "0x1002e308",
+      "expected_hex": "d8f8044040463a465946",
+      "replacement_hex": "f4f712b700bf00bf00bf",
+      "disasm": [
+        "b.w #0x1002e308",
+        "nop",
+        "nop",
+        "nop"
+      ]
+    }
+  ]
+}

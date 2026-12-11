@@ -1,0 +1,20 @@
+{
+  "operation": "extract_original_firmware_only",
+  "modified_firmware_generated": false,
+  "source_name": "Z_6_0380.bin",
+  "source_bytes": 34923366,
+  "source_sha256": "ff978ffdf77c58c0b861a06e16d432d5886969f3cdd05d62f6c8e82e8a4cea54",
+  "module_name": "eg1620_038000.bi",
+  "module_bytes_with_crc": 33502842,
+  "module_sha256_with_crc": "1e6348d58750e67372d0a8e363932c57ee9c04d0eb8f62803bcd19812df0d25c",
+  "module_crc16_xmodem_remainder": 0,
+  "module_crc16_trailer_hex": "f92d",
+  "output_name": "z6-main.bin",
+  "output_bytes": 33502840,
+  "output_sha256": "2953fe932d00d160d9794d8dea0625aeaadf9e0cb82aebca37fe4a79e860ec35",
+  "output_includes_crc": false,
+  "load_base": "0x10020000",
+  "decoder_repository": "sedirk/nikon-z-astro-firmware",
+  "decoder_commit": "2dc5290aece6d59d404972ad4d3aea1f66576d45",
+  "decoder_blob_sha": "a8dad8ccc4ea19a719bfa037d9c3204778eb7a8c"
+}

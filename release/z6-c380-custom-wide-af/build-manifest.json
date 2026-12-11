@@ -1,0 +1,171 @@
+{
+  "format": "nikon-z6-c380-custom-wide-af-phase5-v1",
+  "target_camera": "Nikon Z6 (Gen 1) C 3.80",
+  "features": [
+    "Phase 4: Wide-area AF (L) face/eye/animal subject detection (unmodified in Cave 1)",
+    "Phase 5: Custom Wide-area AF (L) WxH sizing (Hold OK + Main/Sub dials, 35 odd shapes, W*H <= 50)"
+  ],
+  "output_file": "EG162080.BIN",
+  "output_size_bytes": 33502842,
+  "output_sha256": "de473a1c951ed9ddbbd62e02762807f0a51b977415523b45896c9995059e1460",
+  "output_crc16_xmodem": "0xf73b",
+  "output_crc16_remainder": 0,
+  "stock_eg_sha256": "1e6348d58750e67372d0a8e363932c57ee9c04d0eb8f62803bcd19812df0d25c",
+  "cave1_phase4": {
+    "base": "0x1002e020",
+    "size_bytes": 1276,
+    "sha256": "18ba081ed6216f073780aca6a4e8472f7f6d20ab20f12d01f3783b1f21bd285c"
+  },
+  "cave2_phase5": {
+    "base": "0x1002d884",
+    "limit": "0x1002e018",
+    "size_bytes": 928,
+    "free_bytes_remaining": 1012,
+    "sha256": "92e85b34ae2ce186420f11ac479669519349a1c870fd1e0d5c0ce36a9df15b58",
+    "symbols": {
+      "custom_apply_all_crops": "0x1002da26",
+      "custom_grid_reload": "0x1002da04",
+      "custom_input_hook": "0x1002d884",
+      "custom_osd_size": "0x1002d972",
+      "custom_resize_live_box": "0x1002db68",
+      "custom_sync_pdaf_dims": "0x1002daf6"
+    }
+  },
+  "ram_state": {
+    "address": "0xC1900F80",
+    "size_bytes": 8,
+    "boot_behavior": "Zeroed on every cold boot by __scatterload_copy -> stock 5x5 Wide-L"
+  },
+  "phase4_hooks": [
+    {
+      "name": "cv_wide_animal_stage",
+      "site": "0x10073b82",
+      "target": "0x1002e0c0",
+      "window_bytes": 4,
+      "original_hex": "06280dd0",
+      "patched_hex": "baf79dba"
+    },
+    {
+      "name": "cv_submit_wide_roi",
+      "site": "0x10073e1a",
+      "target": "0x1002e020",
+      "window_bytes": 4,
+      "original_hex": "77f1fff8",
+      "patched_hex": "baf701b9"
+    },
+    {
+      "name": "cv_wide_video_window",
+      "site": "0x100b759a",
+      "target": "0x1002e110",
+      "window_bytes": 4,
+      "original_hex": "062901d1",
+      "patched_hex": "76f7b9bd"
+    },
+    {
+      "name": "cv_wide_detection_window",
+      "site": "0x100b9162",
+      "target": "0x1002e0e4",
+      "window_bytes": 4,
+      "original_hex": "fff758ff",
+      "patched_hex": "74f7bfbf"
+    },
+    {
+      "name": "cv_keep_wide_subject",
+      "site": "0x100bb492",
+      "target": "0x1002e138",
+      "window_bytes": 4,
+      "original_hex": "062d09d0",
+      "patched_hex": "72f751be"
+    },
+    {
+      "name": "cv_route_wide_subject",
+      "site": "0x100bb560",
+      "target": "0x1002e170",
+      "window_bytes": 4,
+      "original_hex": "0628d3d1",
+      "patched_hex": "72f706be"
+    },
+    {
+      "name": "af_select_subject",
+      "site": "0x1016a3b6",
+      "target": "0x1002e1e4",
+      "window_bytes": 12,
+      "original_hex": "96f82000dff880a24ff0010b",
+      "patched_hex": "c3f615bf00bf00bf00bf00bf"
+    },
+    {
+      "name": "af_preview_job",
+      "site": "0x1016a606",
+      "target": "0x1002e1a0",
+      "window_bytes": 12,
+      "original_hex": "04f1800000210646fff78afe",
+      "patched_hex": "c3f6cbbd00bf00bf00bf00bf"
+    },
+    {
+      "name": "af_frame_job",
+      "site": "0x1016b7dc",
+      "target": "0x1002e1c0",
+      "window_bytes": 14,
+      "original_hex": "286842f6701101444046fef79efd",
+      "patched_hex": "c2f6f0bc00bf00bf00bf00bf00bf"
+    },
+    {
+      "name": "af_publish_subject",
+      "site": "0x1016e59c",
+      "target": "0x1002e248",
+      "window_bytes": 10,
+      "original_hex": "062804d0032169700020",
+      "patched_hex": "bff654be00bf00bf00bf"
+    },
+    {
+      "name": "af_display_mode",
+      "site": "0x10368880",
+      "target": "0x1002e2b8",
+      "window_bytes": 10,
+      "original_hex": "70b590f8441000240729",
+      "patched_hex": "c5f41abd00bf00bf00bf"
+    },
+    {
+      "name": "af_display_position",
+      "site": "0x10368358",
+      "target": "0x1002e2e0",
+      "window_bytes": 10,
+      "original_hex": "e16e91f84430062b08d0",
+      "patched_hex": "c5f4c2bf00bf00bf00bf"
+    },
+    {
+      "name": "af_draw_wide_outline",
+      "site": "0x104394e0",
+      "target": "0x1002e308",
+      "window_bytes": 10,
+      "original_hex": "d8f8044040463a465946",
+      "patched_hex": "f4f712b700bf00bf00bf"
+    }
+  ],
+  "phase5_hooks": [
+    {
+      "name": "custom_input_hook",
+      "site": "0x1008fe84",
+      "target": "0x1002d884",
+      "window_bytes": 4,
+      "original_hex": "a0f047fb",
+      "patched_hex": "9df7febc"
+    },
+    {
+      "name": "custom_osd_size",
+      "site": "0x10367ba0",
+      "target": "0x1002d972",
+      "window_bytes": 4,
+      "original_hex": "fff717ff",
+      "patched_hex": "c5f4e7be"
+    },
+    {
+      "name": "custom_grid_reload",
+      "site": "0x1016857e",
+      "target": "0x1002da04",
+      "window_bytes": 4,
+      "original_hex": "08f0a4ec",
+      "patched_hex": "c5f641ba"
+    }
+  ]
+}

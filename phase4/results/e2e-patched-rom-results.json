@@ -1,0 +1,106 @@
+{
+  "timestamp": "2026-12-11T12:03:35.625502+08:00",
+  "firmware_tested": "release\\z6-c380-wide-af\\EG162080.BIN",
+  "patched_eg_sha256": "ae14b31ed841bc551e0e462e0f64f8493ba659218c5fbbdbefdd72b364291ba7",
+  "patched_main_sha256": "8493d6c55f3d09fe6b7c11fc33b17304084effa941599eb7b167c40b9cf6e313",
+  "stock_main_sha256": "2953fe932d00d160d9794d8dea0625aeaadf9e0cb82aebca37fe4a79e860ec35",
+  "crc16_xmodem_remainder": 0,
+  "code_cave": {
+    "base": "0x1002e020",
+    "limit": "0x1002e9c0",
+    "used_bytes": 1276,
+    "free_bytes": 1188,
+    "adapter_sha256": "18ba081ed6216f073780aca6a4e8472f7f6d20ab20f12d01f3783b1f21bd285c"
+  },
+  "hooks_verified": 13,
+  "fallback_matrix_size": 13,
+  "passed": true,
+  "tests_run": 20,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "subtests_passed": 203,
+  "subtests_failed": 0,
+  "cases": [
+    {
+      "test": "__main__.ActiveWideLEndToEndTests.test_af_publish_subject_publishes_second_candidate_via_native_continuation",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ActiveWideLEndToEndTests.test_cv_active_wide_l_gates",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ActiveWideLEndToEndTests.test_cv_submit_wide_roi_to_detection_window_pipeline",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ActiveWideLEndToEndTests.test_display_mode_position_and_outline_pipeline",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ActiveWideLEndToEndTests.test_draw_wide_outline_respects_retained_line_capacity_42",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.ActiveWideLEndToEndTests.test_preview_and_frame_jobs_multicandidate_selection_and_fallbacks",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_01_cv_wide_animal_stage_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_02_cv_submit_wide_roi_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_03_cv_wide_video_window_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_04_cv_wide_detection_window_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_05_cv_keep_wide_subject_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_06_cv_route_wide_subject_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_07_af_preview_job_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_08_af_frame_job_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_09_af_select_subject_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_10_af_publish_subject_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_11_af_display_mode_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_12_af_display_position_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.DifferentialFallbackTests.test_13_af_draw_wide_outline_fallback",
+      "status": "passed"
+    },
+    {
+      "test": "__main__.PatchedRomIntegrityTests.test_eg162080_crc_sha256_and_hook_bytes_match_manifest",
+      "status": "passed"
+    }
+  ]
+}

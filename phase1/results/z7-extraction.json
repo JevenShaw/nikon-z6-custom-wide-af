@@ -1,0 +1,18 @@
+{
+  "operation": "extract_original_firmware_only",
+  "modified_firmware_generated": false,
+  "source_name": "Z_7_0380.bin",
+  "source_bytes": 34472614,
+  "source_sha256": "07cf19513ada5b770caec4cfc3531a6734c48aede28dcec037f0f8374ef441a2",
+  "module_name": "eg1610_038000.bi",
+  "module_bytes_with_crc": 33052090,
+  "module_sha256_with_crc": "7f59d8993080203a12692cf6927a0a8218786d3f72230c04174f1563c506a6f6",
+  "module_crc16_xmodem_remainder": 0,
+  "module_crc16_trailer_hex": "08c3",
+  "output_name": "z7-main.bin",
+  "output_bytes": 33052088,
+  "output_sha256": "e6df1764323fb1c287159dd3ce1c84ac93c72b96ba6eb09c070295c093fecbff",
+  "output_includes_crc": false,
+  "load_base": "0x10020000",
+  "decoder_source": "z7-source/src/z7_extensions/container.py"
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Read-only static addendum. No firmware execution or generation.",
+  "field": "frame_state+0xEC / +0xEE",
+  "status": "offset_and_coordinate_dimension_role_confirmed_by_native_consumers",
+  "layout": {
+    "z7": {"frame_pointer_offset": "0x130", "dimension_offsets": ["0xEC", "0xEE"]},
+    "z6": {"frame_pointer_offset": "0x130", "dimension_offsets": ["0xEC", "0xEE"]},
+    "storage": "two contiguous 16-bit fields, also read as one 32-bit word"
+  },
+  "native_consumer": {
+    "z7_range": ["0x10073968", "0x100739A6"],
+    "z6_range": ["0x100737EC", "0x1007382A"],
+    "frame_pointer_load": ["0x10073992", "0x10073816"],
+    "dimension_word_load": ["0x10073996", "0x1007381A"],
+    "dimension_word_stack_copy": ["0x1007399A", "0x1007381E"],
+    "scaler_call": ["0x100739A2", "0x10073826"],
+    "scaler_entry": ["0x10163D20", "0x10164188"],
+    "dataflow": "load context+130; load word at frame+EC; store at sp+8; r1=sp+8; call original two-axis rectangle scaler"
+  },
+  "scaler_evidence_from_cv_audit": {
+    "halfword_reads": [["0x10163D4A", "0x101641B2"], ["0x10163D50", "0x101641B8"]],
+    "axis_divisions": [["0x10163DB6", "0x1016421E"], ["0x10163DBC", "0x10164224"]],
+    "role": "The two fields are used as separate axis dimension divisors, supporting the coordinate-space size interpretation."
+  },
+  "distinct_from_e0_roi": {
+    "frame_E0_E2": "dimension pair copied with E4..EA rectangle into display packet+90..9B",
+    "frame_EC_EE": "separate dimension pair used by native coordinate conversion",
+    "do_not_substitute": true
+  },
+  "producer_search": {
+    "status": "not_exhausted",
+    "candidate_index": ".private/analysis/field-ec-extended-candidates.json",
+    "method": "Candidate-only scan including STRD third-byte 0x3B and 16-bit ADD immediates. Encoded matches may start in literal pools or in the second half of 32-bit instructions.",
+    "negative_examples": [
+      "1016A290 is the second half of MOVW r0,#0x13EC at 1016A28E, not a genuine ADD r0,#EC.",
+      "10144EC2 writes through a different +3A4 object and is not evidence for the context+130 frame-state.",
+      "10161332/3E and 101716CE do not establish the required frame-state object identity."
+    ]
+  },
+  "remaining_gap": "All initialization paths, mode-specific values, ownership and asynchronous lifetime of frame_state+EC/+EE have not been reconstructed. This does not invalidate the independently confirmed field offset and dimension-consumer contract.",
+  "evidence": [
+    "phase1/results/cv-map.json: frame_ec_evidence",
+    ".private/analysis/cv-verified-frame_ec_native_consumer.txt",
+    "phase1/results/display-map.json: frame_roi_bridge"
+  ]
+}

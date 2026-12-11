@@ -1,0 +1,155 @@
+{
+  "timestamp": "2026-12-11T11:25:58.012331+08:00",
+  "scope": "Unicorn ARM instruction replay; simulated candidates and declared external service boundaries",
+  "passed": true,
+  "tests": 27,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "successful_subtests": 2262,
+  "failed_subtests": 0,
+  "arm_runs": 4438,
+  "arm_instructions": 69747,
+  "adapter_sha256": "9f36a14f3680865a126238b8fce1d06f5ca4a8c8e398e33ddf2ce1a7314d292b",
+  "adapter_bytes": 1192,
+  "build_sha256": "23a6c9c28d2a6b5c5d742403fea514b6ae1ad1804c23d25c69f141f468b9a5ba",
+  "source_files": {
+    "phase2\\build_adapter.py": "af4308723c20d780a239af38f9a345551a6efc3f327c9e2c4e61f2bb7e16b711",
+    "phase2\\download_toolchain.py": "ea81e840b10a62b583d350ec1dbb4863cbbfa7896c2fb74593148cc5369a15c7",
+    "phase2\\replay_core.py": "e071eb655eb3ec1edf2a49e15831f7ea2ea61c841430aa4a77cb4ad4af252c4d",
+    "phase2\\run_suite.py": "95bb24cd67522636f66823d79a7341c6ebd4449120646ad9304d45f53808ccad",
+    "phase2\\test_cv_roi.py": "f8bb13e91a48e77a1a31d8058c1f8ded74cccf786a1b371b3b40f6909b8a4971",
+    "phase2\\test_fallback.py": "af09245a097949a81f684ae277863012a1e1f2c4315b8932213ae0b13cfba6f6",
+    "phase2\\test_target_writeback.py": "d6519e1d10c50c644fa2b7f497d8ccfd06a959b4523da1aea15a0f6fe8da3ab2",
+    "phase2\\src\\wide_area_af_z6.S": "fa5a4f18152ff328721f9bdcbda99349db390e415aba40f2069b6531b27fc174"
+  },
+  "original_firmware_unchanged": {
+    "z7": "e6df1764323fb1c287159dd3ce1c84ac93c72b96ba6eb09c070295c093fecbff",
+    "z6": "2953fe932d00d160d9794d8dea0625aeaadf9e0cb82aebca37fe4a79e860ec35",
+    "Z_6_0380.bin": "ff978ffdf77c58c0b861a06e16d432d5886969f3cdd05d62f6c8e82e8a4cea54",
+    "Z_7_0380.bin": "07cf19513ada5b770caec4cfc3531a6734c48aede28dcec037f0f8374ef441a2"
+  },
+  "versions": {
+    "unicorn": "2.1.4",
+    "keystone-engine": "0.9.2",
+    "capstone": "5.0.7",
+    "ziglang": "0.13.0"
+  },
+  "emulator_only_addresses": {
+    "adapter": "0x70000000",
+    "dispatch": "0x0ff00000",
+    "control": "0x71000000"
+  },
+  "camera_io": false,
+  "flashable_firmware_generated": false,
+  "cases": [
+    {
+      "test": "test_cv_roi.CVReplayTests.test_animal_stage_gate",
+      "status": "passed"
+    },
+    {
+      "test": "test_cv_roi.CVReplayTests.test_candidate_route_gate",
+      "status": "passed"
+    },
+    {
+      "test": "test_cv_roi.CVReplayTests.test_keep_subject_gate",
+      "status": "passed"
+    },
+    {
+      "test": "test_cv_roi.CVReplayTests.test_native_window_clips_size_to_image",
+      "status": "passed"
+    },
+    {
+      "test": "test_cv_roi.CVReplayTests.test_real_native_window_size_and_adapter_center",
+      "status": "passed"
+    },
+    {
+      "test": "test_cv_roi.CVReplayTests.test_submit_invalid_frame_does_not_add_roi",
+      "status": "passed"
+    },
+    {
+      "test": "test_cv_roi.CVReplayTests.test_submit_maps_roi_and_preserves_scheduler_arguments",
+      "status": "passed"
+    },
+    {
+      "test": "test_cv_roi.CVReplayTests.test_video_window_subject_mode_gate",
+      "status": "passed"
+    },
+    {
+      "test": "test_fallback.FallbackDifferentialTests.test_all_original_paths_after_disabled_or_unloaded_gate",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_a4_off_and_nonwide_area_resume_native_path",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_empty_candidate_or_invalid_status_reject",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_feature_off_and_inactive_replay_original_window",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_inclusive_roi_edges_accept",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_inside_face_eye_and_animal_modes_write_one_target",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_later_inside_candidate_does_not_override_first_outside_candidate",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_live_mode_changes_after_candidate_creation_resume_native_path",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_multiple_candidates_publish_only_the_first_accepted_candidate",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_native_builder_a4_off_matches_unpatched_stock",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_native_builder_disabled_matches_unpatched_stock",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_native_builder_inside_preserves_target_writeback_to_return",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_native_builder_outside_rejects_to_return",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_null_candidate_pointer_returns_false_without_dereference",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_null_zero_or_reversed_roi_reject",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_outside_and_crossing_center_outside_reject",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_preview_and_frame_callers_pass_roi_to_native_builder",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_same_emulator_enable_then_disable_matches_stock_builder",
+      "status": "passed"
+    },
+    {
+      "test": "test_target_writeback.TargetWritebackTests.test_zero_width_zero_height_and_reversed_candidate_reject",
+      "status": "passed"
+    }
+  ]
+}

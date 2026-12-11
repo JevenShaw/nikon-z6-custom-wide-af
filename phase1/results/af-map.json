@@ -1,0 +1,267 @@
+{
+  "scope": "Static mapping from the two checked, unmodified C3.80 MAIN images; no patch output, simulation or camera operations.",
+  "inputs": {
+    "z7": {
+      "bytes": 33052088,
+      "sha256": "e6df1764323fb1c287159dd3ce1c84ac93c72b96ba6eb09c070295c093fecbff",
+      "base": "0x10020000",
+      "includes_crc": false
+    },
+    "z6": {
+      "bytes": 33502840,
+      "sha256": "2953fe932d00d160d9794d8dea0625aeaadf9e0cb82aebca37fe4a79e860ec35",
+      "base": "0x10020000",
+      "includes_crc": false
+    }
+  },
+  "functions": [
+    {
+      "name": "build_af_targets",
+      "z7": "0x10169dc6",
+      "z6": "0x1016a326",
+      "comparison_bytes": 716,
+      "instructions_each": 244,
+      "non_address_differences": 1,
+      "difference_explanation": "Call argument r2 source line 0x6B4D versus 0x6B44; r1 points to CaptureInformationService.c in both images; r0 PID 0x1326."
+    },
+    {
+      "name": "box_center",
+      "z7": "0x10163abc",
+      "z6": "0x10163f24",
+      "comparison_bytes": 38,
+      "byte_identical": true
+    },
+    {
+      "name": "point_in_box",
+      "z7": "0x10163ce0",
+      "z6": "0x10164148",
+      "comparison_bytes": 50,
+      "byte_identical": true,
+      "bounds": "inclusive signed XYXY"
+    }
+  ],
+  "hooks": [
+    {
+      "name": "af_select_subject",
+      "z7": "0x10169e56",
+      "z6": "0x1016a3b6",
+      "original_window_bytes": 12,
+      "byte_identical": true
+    },
+    {
+      "name": "af_preview_job",
+      "z7": "0x1016a0a6",
+      "z6": "0x1016a606",
+      "original_window_bytes": 12,
+      "byte_identical": true
+    },
+    {
+      "name": "af_frame_job",
+      "z7": "0x1016b27c",
+      "z6": "0x1016b7dc",
+      "original_window_bytes": 14,
+      "byte_identical": true
+    },
+    {
+      "name": "af_publish_subject",
+      "z7": "0x1016e01a",
+      "z6": "0x1016e59c",
+      "original_window_bytes": 10,
+      "byte_identical": true
+    }
+  ],
+  "resumes": [
+    {
+      "name": "preview_continue",
+      "z7_thumb": "0x1016a0b3",
+      "z6_thumb": "0x1016a613",
+      "instruction_boundary_verified": true,
+      "same_instruction_semantics_verified": true
+    },
+    {
+      "name": "frame_continue",
+      "z7_thumb": "0x1016b28b",
+      "z6_thumb": "0x1016b7eb",
+      "instruction_boundary_verified": true,
+      "same_instruction_semantics_verified": true
+    },
+    {
+      "name": "select_original",
+      "z7_thumb": "0x10169e63",
+      "z6_thumb": "0x1016a3c3",
+      "instruction_boundary_verified": true,
+      "same_instruction_semantics_verified": true
+    },
+    {
+      "name": "select_common_continuation",
+      "z7_thumb": "0x1016a031",
+      "z6_thumb": "0x1016a591",
+      "instruction_boundary_verified": true,
+      "same_instruction_semantics_verified": true
+    },
+    {
+      "name": "publish_subject",
+      "z7_thumb": "0x1016e029",
+      "z6_thumb": "0x1016e5ab",
+      "instruction_boundary_verified": true,
+      "same_instruction_semantics_verified": true
+    },
+    {
+      "name": "publish_area",
+      "z7_thumb": "0x1016e025",
+      "z6_thumb": "0x1016e5a7",
+      "instruction_boundary_verified": true,
+      "same_instruction_semantics_verified": true
+    }
+  ],
+  "properties": [
+    {
+      "name": "af_area",
+      "pid": "0x1400",
+      "type": 7,
+      "bytes": 4,
+      "z7_ram": "0xa24f3d60",
+      "z6_ram": "0xc24de910",
+      "z7_rom_record": "0x114d524c",
+      "z6_rom_record": "0x114d9898",
+      "default_in_both": 0,
+      "mode_values": {
+        "wide_l": 4,
+        "auto": 6
+      }
+    },
+    {
+      "name": "a4_detection",
+      "pid": "0x1003",
+      "type": 7,
+      "bytes": 4,
+      "z7_ram": "0xa24f1784",
+      "z6_ram": "0xc24dc334",
+      "z7_rom_record": "0x114d2e2c",
+      "z6_rom_record": "0x114d7478",
+      "default_in_both": 2
+    }
+  ],
+  "candidate_data": {
+    "default_detector_result": {
+      "z7": "0xa236960c",
+      "z6": "0xc235318c",
+      "evidence": "PC-relative loads in builder, resolved against each image"
+    },
+    "record_selection": "Builder passes original r1 through result selector Z7 0x10169D40 / Z6 0x1016A2A0; if non-null, r6=result+0xC; otherwise default detector result.",
+    "shared_fields": {
+      "state": "u8 +0x20",
+      "kind": "u8 +0x21",
+      "aux_state": "u8 +0x22",
+      "count": "u32 +0x2C",
+      "space": "u16 width,height +0x34,+0x36",
+      "rectangles": "8B signed XYXY records starting +0x38, stride8"
+    },
+    "semantic_limit": "Field access/copy is statically verified; runtime candidate labels, count bounds and cross-frame lifetime require additional producer analysis or runtime evidence."
+  },
+  "builder_output": {
+    "r0": "destination target structure",
+    "r1": "frame result selector key/pointer, or zero in preview call",
+    "frame_path_r0": "display_packet+0x9C",
+    "preview_path_r0": "preview_struct+0x80",
+    "selected_roi_for_added_stack_argument": "preview_struct+0x78 or display_packet+0x94",
+    "fields": {
+      "first_rectangle": "+0x4",
+      "target_count": "+0x28C",
+      "subject_count": "+0x2AC",
+      "state": "+0x2A8",
+      "kind": "+0x2A9"
+    },
+    "display_packet_equivalents": {
+      "space": "+0x9C (initialized before builder)",
+      "first_rectangle": "+0xA0",
+      "target_count": "+0x328",
+      "subject_count": "+0x348"
+    }
+  },
+  "field_checks": [
+    {
+      "field": "candidate_state",
+      "z7_instruction": "0x10169e56",
+      "z6_instruction": "0x1016a3b6",
+      "same_access_verified": true
+    },
+    {
+      "field": "candidate_kind",
+      "z7_instruction": "0x10169e6a",
+      "z6_instruction": "0x1016a3ca",
+      "same_access_verified": true
+    },
+    {
+      "field": "candidate_count",
+      "z7_instruction": "0x10169eea",
+      "z6_instruction": "0x1016a44a",
+      "same_access_verified": true
+    },
+    {
+      "field": "target_count",
+      "z7_instruction": "0x10169eee",
+      "z6_instruction": "0x1016a44e",
+      "same_access_verified": true
+    },
+    {
+      "field": "subject_count",
+      "z7_instruction": "0x10169ef4",
+      "z6_instruction": "0x1016a454",
+      "same_access_verified": true
+    },
+    {
+      "field": "candidate_rectangles",
+      "z7_instruction": "0x10169f10",
+      "z6_instruction": "0x1016a470",
+      "same_access_verified": true
+    },
+    {
+      "field": "target_rectangles",
+      "z7_instruction": "0x10169f14",
+      "z6_instruction": "0x1016a474",
+      "same_access_verified": true
+    },
+    {
+      "field": "candidate_space_width",
+      "z7_instruction": "0x1016e05c",
+      "z6_instruction": "0x1016e5de",
+      "same_access_verified": true
+    },
+    {
+      "field": "candidate_space_height",
+      "z7_instruction": "0x1016e066",
+      "z6_instruction": "0x1016e5e8",
+      "same_access_verified": true
+    },
+    {
+      "field": "frame_packet_base_plus_90",
+      "z7_instruction": "0x1016b262",
+      "z6_instruction": "0x1016b7c2",
+      "same_access_verified": true
+    },
+    {
+      "field": "frame_packet_base_plus_9c",
+      "z7_instruction": "0x1016b26c",
+      "z6_instruction": "0x1016b7cc",
+      "same_access_verified": true
+    },
+    {
+      "field": "frame_packet_restore_base",
+      "z7_instruction": "0x1016b272",
+      "z6_instruction": "0x1016b7d2",
+      "same_access_verified": true
+    },
+    {
+      "field": "frame_builder_destination",
+      "z7_instruction": "0x1016b276",
+      "z6_instruction": "0x1016b7d6",
+      "same_access_verified": true
+    }
+  ],
+  "limitations": [
+    "No new firmware or module emitted.",
+    "No validation of inserted hooks, register/stack preservation, sensor AF, runtime timing or actual eye acquisition.",
+    "A statically corresponding instruction region is necessary but insufficient for a deployable port."
+  ]
+}

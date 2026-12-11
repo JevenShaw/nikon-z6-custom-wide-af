@@ -1,0 +1,338 @@
+{
+  "scope": "Stock hook windows only; full enclosing-function checks are separate",
+  "base": "0x10020000",
+  "inputs": {
+    "z7": "e6df1764323fb1c287159dd3ce1c84ac93c72b96ba6eb09c070295c093fecbff",
+    "z6": "2953fe932d00d160d9794d8dea0625aeaadf9e0cb82aebca37fe4a79e860ec35"
+  },
+  "hook_count": 13,
+  "all_windows_complete": true,
+  "all_windows_normalized_equal": true,
+  "hooks": [
+    {
+      "name": "cv_wide_animal_stage",
+      "z7": "0x10073cfe",
+      "z6": "0x10073b82",
+      "window_bytes": 4,
+      "z7_expected": "06280dd0",
+      "z6_original": "06280dd0",
+      "instruction_counts": [
+        2,
+        2
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "cmp r0, #6",
+        "beq #0x10073d1e"
+      ],
+      "instructions_z6": [
+        "cmp r0, #6",
+        "beq #0x10073ba2"
+      ]
+    },
+    {
+      "name": "cv_submit_wide_roi",
+      "z7": "0x10073f96",
+      "z6": "0x10073e1a",
+      "window_bytes": 4,
+      "z7_expected": "75f13ff9",
+      "z6_original": "77f1fff8",
+      "instruction_counts": [
+        1,
+        1
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": false,
+      "instructions_z7": [
+        "bl #0x101e9218"
+      ],
+      "instructions_z6": [
+        "bl #0x101eb01c"
+      ]
+    },
+    {
+      "name": "cv_wide_video_window",
+      "z7": "0x100b734a",
+      "z6": "0x100b759a",
+      "window_bytes": 4,
+      "z7_expected": "062901d1",
+      "z6_original": "062901d1",
+      "instruction_counts": [
+        2,
+        2
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "cmp r1, #6",
+        "bne #0x100b7352"
+      ],
+      "instructions_z6": [
+        "cmp r1, #6",
+        "bne #0x100b75a2"
+      ]
+    },
+    {
+      "name": "cv_wide_detection_window",
+      "z7": "0x100b8f12",
+      "z6": "0x100b9162",
+      "window_bytes": 4,
+      "z7_expected": "fff758ff",
+      "z6_original": "fff758ff",
+      "instruction_counts": [
+        1,
+        1
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "bl #0x100b8dc6"
+      ],
+      "instructions_z6": [
+        "bl #0x100b9016"
+      ]
+    },
+    {
+      "name": "cv_keep_wide_subject",
+      "z7": "0x100bb242",
+      "z6": "0x100bb492",
+      "window_bytes": 4,
+      "z7_expected": "062d09d0",
+      "z6_original": "062d09d0",
+      "instruction_counts": [
+        2,
+        2
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "cmp r5, #6",
+        "beq #0x100bb25a"
+      ],
+      "instructions_z6": [
+        "cmp r5, #6",
+        "beq #0x100bb4aa"
+      ]
+    },
+    {
+      "name": "cv_route_wide_subject",
+      "z7": "0x100bb310",
+      "z6": "0x100bb560",
+      "window_bytes": 4,
+      "z7_expected": "0628d3d1",
+      "z6_original": "0628d3d1",
+      "instruction_counts": [
+        2,
+        2
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "cmp r0, #6",
+        "bne #0x100bb2bc"
+      ],
+      "instructions_z6": [
+        "cmp r0, #6",
+        "bne #0x100bb50c"
+      ]
+    },
+    {
+      "name": "af_select_subject",
+      "z7": "0x10169e56",
+      "z6": "0x1016a3b6",
+      "window_bytes": 12,
+      "z7_expected": "96f82000dff880a24ff0010b",
+      "z6_original": "96f82000dff880a24ff0010b",
+      "instruction_counts": [
+        3,
+        3
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "ldrb.w r0, [r6, #0x20]",
+        "ldr.w sl, [pc, #0x280] ; literal @1016a0dc = a236960c",
+        "mov.w fp, #1"
+      ],
+      "instructions_z6": [
+        "ldrb.w r0, [r6, #0x20]",
+        "ldr.w sl, [pc, #0x280] ; literal @1016a63c = c235318c",
+        "mov.w fp, #1"
+      ]
+    },
+    {
+      "name": "af_preview_job",
+      "z7": "0x1016a0a6",
+      "z6": "0x1016a606",
+      "window_bytes": 12,
+      "z7_expected": "04f1800000210646fff78afe",
+      "z6_original": "04f1800000210646fff78afe",
+      "instruction_counts": [
+        4,
+        4
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "add.w r0, r4, #0x80",
+        "movs r1, #0",
+        "mov r6, r0",
+        "bl #0x10169dc6"
+      ],
+      "instructions_z6": [
+        "add.w r0, r4, #0x80",
+        "movs r1, #0",
+        "mov r6, r0",
+        "bl #0x1016a326"
+      ]
+    },
+    {
+      "name": "af_frame_job",
+      "z7": "0x1016b27c",
+      "z6": "0x1016b7dc",
+      "window_bytes": 14,
+      "z7_expected": "286842f6701101444046fef79efd",
+      "z6_original": "286842f6701101444046fef79efd",
+      "instruction_counts": [
+        5,
+        5
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "ldr r0, [r5]",
+        "movw r1, #0x2970",
+        "add r1, r0",
+        "mov r0, r8",
+        "bl #0x10169dc6"
+      ],
+      "instructions_z6": [
+        "ldr r0, [r5]",
+        "movw r1, #0x2970",
+        "add r1, r0",
+        "mov r0, r8",
+        "bl #0x1016a326"
+      ]
+    },
+    {
+      "name": "af_publish_subject",
+      "z7": "0x1016e01a",
+      "z6": "0x1016e59c",
+      "window_bytes": 10,
+      "z7_expected": "062804d0032169700020",
+      "z6_original": "062804d0032169700020",
+      "instruction_counts": [
+        5,
+        5
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "cmp r0, #6",
+        "beq #0x1016e028",
+        "movs r1, #3",
+        "strb r1, [r5, #1]",
+        "movs r0, #0"
+      ],
+      "instructions_z6": [
+        "cmp r0, #6",
+        "beq #0x1016e5aa",
+        "movs r1, #3",
+        "strb r1, [r5, #1]",
+        "movs r0, #0"
+      ]
+    },
+    {
+      "name": "af_display_mode",
+      "z7": "0x1036629c",
+      "z6": "0x10368880",
+      "window_bytes": 10,
+      "z7_expected": "70b590f8441000240729",
+      "z6_original": "70b590f8441000240729",
+      "instruction_counts": [
+        4,
+        4
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "push {r4, r5, r6, lr}",
+        "ldrb.w r1, [r0, #0x44]",
+        "movs r4, #0",
+        "cmp r1, #7"
+      ],
+      "instructions_z6": [
+        "push {r4, r5, r6, lr}",
+        "ldrb.w r1, [r0, #0x44]",
+        "movs r4, #0",
+        "cmp r1, #7"
+      ]
+    },
+    {
+      "name": "af_display_position",
+      "z7": "0x10365d74",
+      "z6": "0x10368358",
+      "window_bytes": 10,
+      "z7_expected": "e16e91f84430062b08d0",
+      "z6_original": "e16e91f84430062b08d0",
+      "instruction_counts": [
+        4,
+        4
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "ldr r1, [r4, #0x6c]",
+        "ldrb.w r3, [r1, #0x44]",
+        "cmp r3, #6",
+        "beq #0x10365d90"
+      ],
+      "instructions_z6": [
+        "ldr r1, [r4, #0x6c]",
+        "ldrb.w r3, [r1, #0x44]",
+        "cmp r3, #6",
+        "beq #0x10368374"
+      ]
+    },
+    {
+      "name": "af_draw_wide_outline",
+      "z7": "0x10436a24",
+      "z6": "0x104394e0",
+      "window_bytes": 10,
+      "z7_expected": "d8f8044040463a465946",
+      "z6_original": "d8f8044040463a465946",
+      "instruction_counts": [
+        4,
+        4
+      ],
+      "complete_decode": true,
+      "normalized_equal": true,
+      "original_exact_equal": true,
+      "instructions_z7": [
+        "ldr.w r4, [r8, #4]",
+        "mov r0, r8",
+        "mov r2, r7",
+        "mov r1, fp"
+      ],
+      "instructions_z6": [
+        "ldr.w r4, [r8, #4]",
+        "mov r0, r8",
+        "mov r2, r7",
+        "mov r1, fp"
+      ]
+    }
+  ]
+}

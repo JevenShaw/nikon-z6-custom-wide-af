@@ -1,0 +1,20 @@
+[
+  {
+    "file": "Z_6_0380.bin",
+    "page": "https://downloadcenter.nikonimglib.com/en/download/fw/557.html",
+    "redirect": "https://crossgate.nikonimglib.com/dsd_redirect/redirect.do?P=NCOkh72&R=2G7fy19&L=CHzmA07&O=BBV1800",
+    "resolved_url": "https://download.nikonimglib.com/archive7/3wYNs00xVSiD07LB2RY19q7I3N76/Z_6_0380.bin",
+    "size": 34923366,
+    "sha256": "ff978ffdf77c58c0b861a06e16d432d5886969f3cdd05d62f6c8e82e8a4cea54",
+    "verified_utc": "2026-12-11T02:55:49.565006+00:00"
+  },
+  {
+    "file": "Z_7_0380.bin",
+    "page": "https://downloadcenter.nikonimglib.com/en/download/fw/558.html",
+    "redirect": "https://crossgate.nikonimglib.com/dsd_redirect/redirect.do?P=ikdq374&R=ycEng19&L=WiqXi07&O=8Z9TP00",
+    "resolved_url": "https://download.nikonimglib.com/archive7/Xcz6O00Bq5Y20724SD619Jy1Dx78/Z_7_0380.bin",
+    "size": 34472614,
+    "sha256": "07cf19513ada5b770caec4cfc3531a6734c48aede28dcec037f0f8374ef441a2",
+    "verified_utc": "2026-12-11T02:55:54.533213+00:00"
+  }
+]

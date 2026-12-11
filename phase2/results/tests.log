@@ -1,0 +1,32 @@
+test_animal_stage_gate (test_cv_roi.CVReplayTests.test_animal_stage_gate) ... ok
+test_candidate_route_gate (test_cv_roi.CVReplayTests.test_candidate_route_gate) ... ok
+test_keep_subject_gate (test_cv_roi.CVReplayTests.test_keep_subject_gate) ... ok
+test_native_window_clips_size_to_image (test_cv_roi.CVReplayTests.test_native_window_clips_size_to_image) ... ok
+test_real_native_window_size_and_adapter_center (test_cv_roi.CVReplayTests.test_real_native_window_size_and_adapter_center) ... ok
+test_submit_invalid_frame_does_not_add_roi (test_cv_roi.CVReplayTests.test_submit_invalid_frame_does_not_add_roi) ... ok
+test_submit_maps_roi_and_preserves_scheduler_arguments (test_cv_roi.CVReplayTests.test_submit_maps_roi_and_preserves_scheduler_arguments) ... ok
+test_video_window_subject_mode_gate (test_cv_roi.CVReplayTests.test_video_window_subject_mode_gate) ... ok
+test_all_original_paths_after_disabled_or_unloaded_gate (test_fallback.FallbackDifferentialTests.test_all_original_paths_after_disabled_or_unloaded_gate) ... ok
+test_a4_off_and_nonwide_area_resume_native_path (test_target_writeback.TargetWritebackTests.test_a4_off_and_nonwide_area_resume_native_path) ... ok
+test_empty_candidate_or_invalid_status_reject (test_target_writeback.TargetWritebackTests.test_empty_candidate_or_invalid_status_reject) ... ok
+test_feature_off_and_inactive_replay_original_window (test_target_writeback.TargetWritebackTests.test_feature_off_and_inactive_replay_original_window) ... ok
+test_inclusive_roi_edges_accept (test_target_writeback.TargetWritebackTests.test_inclusive_roi_edges_accept) ... ok
+test_inside_face_eye_and_animal_modes_write_one_target (test_target_writeback.TargetWritebackTests.test_inside_face_eye_and_animal_modes_write_one_target) ... ok
+test_later_inside_candidate_does_not_override_first_outside_candidate (test_target_writeback.TargetWritebackTests.test_later_inside_candidate_does_not_override_first_outside_candidate) ... ok
+test_live_mode_changes_after_candidate_creation_resume_native_path (test_target_writeback.TargetWritebackTests.test_live_mode_changes_after_candidate_creation_resume_native_path) ... ok
+test_multiple_candidates_publish_only_the_first_accepted_candidate (test_target_writeback.TargetWritebackTests.test_multiple_candidates_publish_only_the_first_accepted_candidate) ... ok
+test_native_builder_a4_off_matches_unpatched_stock (test_target_writeback.TargetWritebackTests.test_native_builder_a4_off_matches_unpatched_stock) ... ok
+test_native_builder_disabled_matches_unpatched_stock (test_target_writeback.TargetWritebackTests.test_native_builder_disabled_matches_unpatched_stock) ... ok
+test_native_builder_inside_preserves_target_writeback_to_return (test_target_writeback.TargetWritebackTests.test_native_builder_inside_preserves_target_writeback_to_return) ... ok
+test_native_builder_outside_rejects_to_return (test_target_writeback.TargetWritebackTests.test_native_builder_outside_rejects_to_return) ... ok
+test_null_candidate_pointer_returns_false_without_dereference (test_target_writeback.TargetWritebackTests.test_null_candidate_pointer_returns_false_without_dereference) ... ok
+test_null_zero_or_reversed_roi_reject (test_target_writeback.TargetWritebackTests.test_null_zero_or_reversed_roi_reject) ... ok
+test_outside_and_crossing_center_outside_reject (test_target_writeback.TargetWritebackTests.test_outside_and_crossing_center_outside_reject) ... ok
+test_preview_and_frame_callers_pass_roi_to_native_builder (test_target_writeback.TargetWritebackTests.test_preview_and_frame_callers_pass_roi_to_native_builder) ... ok
+test_same_emulator_enable_then_disable_matches_stock_builder (test_target_writeback.TargetWritebackTests.test_same_emulator_enable_then_disable_matches_stock_builder) ... ok
+test_zero_width_zero_height_and_reversed_candidate_reject (test_target_writeback.TargetWritebackTests.test_zero_width_zero_height_and_reversed_candidate_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.081s
+
+OK

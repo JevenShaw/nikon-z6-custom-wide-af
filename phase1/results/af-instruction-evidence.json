@@ -1,0 +1,679 @@
+{
+  "method": "Full paired ranges normalized only for branch destinations and PC-relative literal pool displacement; remaining differences recorded. Disassembly private.",
+  "inputs": {
+    "z7": "e6df1764323fb1c287159dd3ce1c84ac93c72b96ba6eb09c070295c093fecbff",
+    "z6": "2953fe932d00d160d9794d8dea0625aeaadf9e0cb82aebca37fe4a79e860ec35"
+  },
+  "pairs": [
+    {
+      "name": "af_builder",
+      "z7_va": "0x10169dc6",
+      "z6_va": "0x1016a326",
+      "bytes": 716,
+      "z7_instructions": 244,
+      "z6_instructions": 244,
+      "normalized_equal": false,
+      "byte_identical": false,
+      "differences": [
+        {
+          "z7_va": "0x10169e38",
+          "z6_va": "0x1016a398",
+          "kind": "non-address instruction difference"
+        }
+      ],
+      "literal_pairs": [
+        {
+          "z7": {
+            "load_va": "0x10169de6",
+            "literal_va": "0x1016a0d8",
+            "value": "0xa2363378"
+          },
+          "z6": {
+            "load_va": "0x1016a346",
+            "literal_va": "0x1016a638",
+            "value": "0xc234cef8"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169dfe",
+            "literal_va": "0x1016a0dc",
+            "value": "0xa236960c"
+          },
+          "z6": {
+            "load_va": "0x1016a35e",
+            "literal_va": "0x1016a63c",
+            "value": "0xc235318c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169e36",
+            "literal_va": "0x1016a0e0",
+            "value": "0x10164970"
+          },
+          "z6": {
+            "load_va": "0x1016a396",
+            "literal_va": "0x1016a640",
+            "value": "0x10164ee0"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169e48",
+            "literal_va": "0x1016a0dc",
+            "value": "0xa236960c"
+          },
+          "z6": {
+            "load_va": "0x1016a3a8",
+            "literal_va": "0x1016a63c",
+            "value": "0xc235318c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169e5a",
+            "literal_va": "0x1016a0dc",
+            "value": "0xa236960c"
+          },
+          "z6": {
+            "load_va": "0x1016a3ba",
+            "literal_va": "0x1016a63c",
+            "value": "0xc235318c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169e8c",
+            "literal_va": "0x1016a0e4",
+            "value": "0xa18b60d0"
+          },
+          "z6": {
+            "load_va": "0x1016a3ec",
+            "literal_va": "0x1016a644",
+            "value": "0xc18b6208"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169e9a",
+            "literal_va": "0x1016a0e8",
+            "value": "0xa23698e4"
+          },
+          "z6": {
+            "load_va": "0x1016a3fa",
+            "literal_va": "0x1016a648",
+            "value": "0xc2353464"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169eac",
+            "literal_va": "0x1016a0ec",
+            "value": "0xa2367564"
+          },
+          "z6": {
+            "load_va": "0x1016a40c",
+            "literal_va": "0x1016a64c",
+            "value": "0xc23510e4"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169f38",
+            "literal_va": "0x1016a0f0",
+            "value": "0xa2369c1c"
+          },
+          "z6": {
+            "load_va": "0x1016a498",
+            "literal_va": "0x1016a650",
+            "value": "0xc235379c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169f90",
+            "literal_va": "0x1016a0e4",
+            "value": "0xa18b60d0"
+          },
+          "z6": {
+            "load_va": "0x1016a4f0",
+            "literal_va": "0x1016a644",
+            "value": "0xc18b6208"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169f9c",
+            "literal_va": "0x1016a0ec",
+            "value": "0xa2367564"
+          },
+          "z6": {
+            "load_va": "0x1016a4fc",
+            "literal_va": "0x1016a64c",
+            "value": "0xc23510e4"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169fd2",
+            "literal_va": "0x1016a0e8",
+            "value": "0xa23698e4"
+          },
+          "z6": {
+            "load_va": "0x1016a532",
+            "literal_va": "0x1016a648",
+            "value": "0xc2353464"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x1016a042",
+            "literal_va": "0x1016a0d0",
+            "value": "0xa236b6fc"
+          },
+          "z6": {
+            "load_va": "0x1016a5a2",
+            "literal_va": "0x1016a630",
+            "value": "0xc235527c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x1016a072",
+            "literal_va": "0x1016a0f0",
+            "value": "0xa2369c1c"
+          },
+          "z6": {
+            "load_va": "0x1016a5d2",
+            "literal_va": "0x1016a650",
+            "value": "0xc235379c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x1016a086",
+            "literal_va": "0x1016a0d8",
+            "value": "0xa2363378"
+          },
+          "z6": {
+            "load_va": "0x1016a5e6",
+            "literal_va": "0x1016a638",
+            "value": "0xc234cef8"
+          }
+        }
+      ],
+      "call_pairs": [
+        {
+          "z7_callsite": "0x10169de0",
+          "z6_callsite": "0x1016a340",
+          "z7_target": "#0x101681f8",
+          "z6_target": "#0x10168758"
+        },
+        {
+          "z7_callsite": "0x10169dec",
+          "z6_callsite": "0x1016a34c",
+          "z7_target": "#0x1017095a",
+          "z6_target": "#0x10170e06"
+        },
+        {
+          "z7_callsite": "0x10169df2",
+          "z6_callsite": "0x1016a352",
+          "z7_target": "#0x10169d40",
+          "z6_target": "#0x1016a2a0"
+        },
+        {
+          "z7_callsite": "0x10169e18",
+          "z6_callsite": "0x1016a378",
+          "z7_target": "#0x1016468a",
+          "z6_target": "#0x10164bfa"
+        },
+        {
+          "z7_callsite": "0x10169e26",
+          "z6_callsite": "0x1016a386",
+          "z7_target": "#0x101651ca",
+          "z6_target": "#0x1016573a"
+        },
+        {
+          "z7_callsite": "0x10169e30",
+          "z6_callsite": "0x1016a390",
+          "z7_target": "#0x101651ca",
+          "z6_target": "#0x1016573a"
+        },
+        {
+          "z7_callsite": "0x10169e40",
+          "z6_callsite": "0x1016a3a0",
+          "z7_target": "#0x1016fef2",
+          "z6_target": "#0x1017039e"
+        },
+        {
+          "z7_callsite": "0x10169e88",
+          "z6_callsite": "0x1016a3e8",
+          "z7_target": "#0x1016468a",
+          "z6_target": "#0x10164bfa"
+        },
+        {
+          "z7_callsite": "0x10169e9e",
+          "z6_callsite": "0x1016a3fe",
+          "z7_target": "#0x10169c5e",
+          "z6_target": "#0x1016a1be"
+        },
+        {
+          "z7_callsite": "0x10169ecc",
+          "z6_callsite": "0x1016a42c",
+          "z7_target": "#0x10170ad4",
+          "z6_target": "#0x10170f80"
+        },
+        {
+          "z7_callsite": "0x10169eda",
+          "z6_callsite": "0x1016a43a",
+          "z7_target": "#0x10170ad4",
+          "z6_target": "#0x10170f80"
+        },
+        {
+          "z7_callsite": "0x10169f98",
+          "z6_callsite": "0x1016a4f8",
+          "z7_target": "#0x10163abc",
+          "z6_target": "#0x10163f24"
+        },
+        {
+          "z7_callsite": "0x1016a056",
+          "z6_callsite": "0x1016a5b6",
+          "z7_target": "#0x10170ad4",
+          "z6_target": "#0x10170f80"
+        },
+        {
+          "z7_callsite": "0x1016a088",
+          "z6_callsite": "0x1016a5e8",
+          "z7_target": "#0x1017093e",
+          "z6_target": "#0x10170dea"
+        }
+      ],
+      "z7_block_sha256": "c0dc5627a4d6534ba37e1243890afb044bb5fdf57a5fc2106aa84a311f54820c",
+      "z6_block_sha256": "2048ef6b9e1f9b71d49a9b740f31c664bb102d573db3fa7a3e263e1c61f4c6a8"
+    },
+    {
+      "name": "af_select_hook",
+      "z7_va": "0x10169e56",
+      "z6_va": "0x1016a3b6",
+      "bytes": 12,
+      "z7_instructions": 3,
+      "z6_instructions": 3,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [
+        {
+          "z7": {
+            "load_va": "0x10169e5a",
+            "literal_va": "0x1016a0dc",
+            "value": "0xa236960c"
+          },
+          "z6": {
+            "load_va": "0x1016a3ba",
+            "literal_va": "0x1016a63c",
+            "value": "0xc235318c"
+          }
+        }
+      ],
+      "call_pairs": [],
+      "z7_block_sha256": "1d7cfb029008129fc64b7b3573ab8fa572c0baaa8b092a10a1592178bb21e4af",
+      "z6_block_sha256": "1d7cfb029008129fc64b7b3573ab8fa572c0baaa8b092a10a1592178bb21e4af"
+    },
+    {
+      "name": "af_preview_hook",
+      "z7_va": "0x1016a0a6",
+      "z6_va": "0x1016a606",
+      "bytes": 12,
+      "z7_instructions": 4,
+      "z6_instructions": 4,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [],
+      "call_pairs": [
+        {
+          "z7_callsite": "0x1016a0ae",
+          "z6_callsite": "0x1016a60e",
+          "z7_target": "#0x10169dc6",
+          "z6_target": "#0x1016a326"
+        }
+      ],
+      "z7_block_sha256": "8f569f28713365bc7a02cc9926cd889302c8521bbcf2a58a5b625003577eb438",
+      "z6_block_sha256": "8f569f28713365bc7a02cc9926cd889302c8521bbcf2a58a5b625003577eb438"
+    },
+    {
+      "name": "af_frame_hook",
+      "z7_va": "0x1016b27c",
+      "z6_va": "0x1016b7dc",
+      "bytes": 14,
+      "z7_instructions": 5,
+      "z6_instructions": 5,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [],
+      "call_pairs": [
+        {
+          "z7_callsite": "0x1016b286",
+          "z6_callsite": "0x1016b7e6",
+          "z7_target": "#0x10169dc6",
+          "z6_target": "#0x1016a326"
+        }
+      ],
+      "z7_block_sha256": "4a44541aec71e0b56c42ae2901ca045ab1671a4160de7b55d6b24ae58a201595",
+      "z6_block_sha256": "4a44541aec71e0b56c42ae2901ca045ab1671a4160de7b55d6b24ae58a201595"
+    },
+    {
+      "name": "af_publish_hook",
+      "z7_va": "0x1016e01a",
+      "z6_va": "0x1016e59c",
+      "bytes": 10,
+      "z7_instructions": 5,
+      "z6_instructions": 5,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [],
+      "call_pairs": [],
+      "z7_block_sha256": "d666900b167ff12f985c2e233da5289e31bae4c295bd21de63e089e51ad4ff45",
+      "z6_block_sha256": "d666900b167ff12f985c2e233da5289e31bae4c295bd21de63e089e51ad4ff45"
+    },
+    {
+      "name": "af_publish_tail",
+      "z7_va": "0x1016e01a",
+      "z6_va": "0x1016e59c",
+      "bytes": 140,
+      "z7_instructions": 62,
+      "z6_instructions": 62,
+      "normalized_equal": true,
+      "byte_identical": false,
+      "differences": [],
+      "literal_pairs": [
+        {
+          "z7": {
+            "load_va": "0x1016e080",
+            "literal_va": "0x1016e218",
+            "value": "0xa23698d4"
+          },
+          "z6": {
+            "load_va": "0x1016e602",
+            "literal_va": "0x1016e79c",
+            "value": "0xc2353454"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x1016e09c",
+            "literal_va": "0x1016e1fc",
+            "value": "0xa2363354"
+          },
+          "z6": {
+            "load_va": "0x1016e61e",
+            "literal_va": "0x1016e780",
+            "value": "0xc234ced4"
+          }
+        }
+      ],
+      "call_pairs": [
+        {
+          "z7_callsite": "0x1016e098",
+          "z6_callsite": "0x1016e61a",
+          "z7_target": "#0x10170ad4",
+          "z6_target": "#0x10170f80"
+        },
+        {
+          "z7_callsite": "0x1016e0a0",
+          "z6_callsite": "0x1016e622",
+          "z7_target": "#0x1017093e",
+          "z6_target": "#0x10170dea"
+        }
+      ],
+      "z7_block_sha256": "f21fc42cfc469099720bce4a7db83a5d01ec5172b40f2ae4f360d59f248ec2a1",
+      "z6_block_sha256": "821dfd224bafc6f5fdc9cb7e6ce6d39a8d1d0031a68150e64c0692ae38867ffb"
+    },
+    {
+      "name": "box_center",
+      "z7_va": "0x10163abc",
+      "z6_va": "0x10163f24",
+      "bytes": 38,
+      "z7_instructions": 13,
+      "z6_instructions": 13,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [],
+      "call_pairs": [],
+      "z7_block_sha256": "beb225589a76b9c762ccf19720db0b28298b159983412e4657303e2ce944863a",
+      "z6_block_sha256": "beb225589a76b9c762ccf19720db0b28298b159983412e4657303e2ce944863a"
+    },
+    {
+      "name": "point_in_box",
+      "z7_va": "0x10163ce0",
+      "z6_va": "0x10164148",
+      "bytes": 50,
+      "z7_instructions": 19,
+      "z6_instructions": 19,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [],
+      "call_pairs": [],
+      "z7_block_sha256": "995155b85d99014b8fee441c9fd0eb88a211e6daf4a4c96aa2237263664118d8",
+      "z6_block_sha256": "995155b85d99014b8fee441c9fd0eb88a211e6daf4a4c96aa2237263664118d8"
+    },
+    {
+      "name": "af_result_selector",
+      "z7_va": "0x10169d40",
+      "z6_va": "0x1016a2a0",
+      "bytes": 38,
+      "z7_instructions": 15,
+      "z6_instructions": 15,
+      "normalized_equal": true,
+      "byte_identical": false,
+      "differences": [],
+      "literal_pairs": [
+        {
+          "z7": {
+            "load_va": "0x10169d48",
+            "literal_va": "0x1016a0d4",
+            "value": "0xa236f61c"
+          },
+          "z6": {
+            "load_va": "0x1016a2a8",
+            "literal_va": "0x1016a634",
+            "value": "0xc235919c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169d50",
+            "literal_va": "0x1016a0d4",
+            "value": "0xa236f61c"
+          },
+          "z6": {
+            "load_va": "0x1016a2b0",
+            "literal_va": "0x1016a634",
+            "value": "0xc235919c"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x10169d58",
+            "literal_va": "0x1016a0d4",
+            "value": "0xa236f61c"
+          },
+          "z6": {
+            "load_va": "0x1016a2b8",
+            "literal_va": "0x1016a634",
+            "value": "0xc235919c"
+          }
+        }
+      ],
+      "call_pairs": [
+        {
+          "z7_callsite": "0x10169d4a",
+          "z6_callsite": "0x1016a2aa",
+          "z7_target": "#0x100ce908",
+          "z6_target": "#0x100ceb30"
+        },
+        {
+          "z7_callsite": "0x10169d52",
+          "z6_callsite": "0x1016a2b2",
+          "z7_target": "#0x100ce900",
+          "z6_target": "#0x100ceb28"
+        },
+        {
+          "z7_callsite": "0x10169d5a",
+          "z6_callsite": "0x1016a2ba",
+          "z7_target": "#0x100ce8e6",
+          "z6_target": "#0x100ceb0e"
+        }
+      ],
+      "z7_block_sha256": "6080807d2b73aabca19b4fb5a883b16b186fba60424bb8ccb5e439a1b7251e05",
+      "z6_block_sha256": "6b5a4044e867ee819e47d2e13f717d730144c61230dc3ae4a37cf508fb447747"
+    },
+    {
+      "name": "preview_before_literal_pool",
+      "z7_va": "0x1016a092",
+      "z6_va": "0x1016a5f2",
+      "bytes": 62,
+      "z7_instructions": 21,
+      "z6_instructions": 21,
+      "normalized_equal": true,
+      "byte_identical": false,
+      "differences": [],
+      "literal_pairs": [
+        {
+          "z7": {
+            "load_va": "0x1016a098",
+            "literal_va": "0x1016a0ec",
+            "value": "0xa2367564"
+          },
+          "z6": {
+            "load_va": "0x1016a5f8",
+            "literal_va": "0x1016a64c",
+            "value": "0xc23510e4"
+          }
+        }
+      ],
+      "call_pairs": [
+        {
+          "z7_callsite": "0x1016a0a2",
+          "z6_callsite": "0x1016a602",
+          "z7_target": "#0x10170a1c",
+          "z6_target": "#0x10170ec8"
+        },
+        {
+          "z7_callsite": "0x1016a0ae",
+          "z6_callsite": "0x1016a60e",
+          "z7_target": "#0x10169dc6",
+          "z6_target": "#0x1016a326"
+        },
+        {
+          "z7_callsite": "0x1016a0bc",
+          "z6_callsite": "0x1016a61c",
+          "z7_target": "#0x10169c1c",
+          "z6_target": "#0x1016a17c"
+        },
+        {
+          "z7_callsite": "0x1016a0c4",
+          "z6_callsite": "0x1016a624",
+          "z7_target": "#0x1016468a",
+          "z6_target": "#0x10164bfa"
+        }
+      ],
+      "z7_block_sha256": "081e67647818e41986b2a499167a47631a962a9b3ffe6958202b1188d5d8c7ec",
+      "z6_block_sha256": "1464d26e584310bf5017225c934a67411b707ae77ac6d85f940c630d0f6b9ed7"
+    },
+    {
+      "name": "preview_after_literal_pool",
+      "z7_va": "0x1016a0f4",
+      "z6_va": "0x1016a654",
+      "bytes": 182,
+      "z7_instructions": 60,
+      "z6_instructions": 60,
+      "normalized_equal": true,
+      "byte_identical": false,
+      "differences": [],
+      "literal_pairs": [
+        {
+          "z7": {
+            "load_va": "0x1016a10c",
+            "literal_va": "0x1016a50c",
+            "value": "0x40000126"
+          },
+          "z6": {
+            "load_va": "0x1016a66c",
+            "literal_va": "0x1016aa6c",
+            "value": "0x40000126"
+          }
+        },
+        {
+          "z7": {
+            "load_va": "0x1016a186",
+            "literal_va": "0x1016a510",
+            "value": "0xa18b60d0"
+          },
+          "z6": {
+            "load_va": "0x1016a6e6",
+            "literal_va": "0x1016aa70",
+            "value": "0xc18b6208"
+          }
+        }
+      ],
+      "call_pairs": [
+        {
+          "z7_callsite": "0x1016a116",
+          "z6_callsite": "0x1016a676",
+          "z7_target": "#0x1016eef0",
+          "z6_target": "#0x1016f4a6"
+        },
+        {
+          "z7_callsite": "0x1016a124",
+          "z6_callsite": "0x1016a684",
+          "z7_target": "#0x10348a64",
+          "z6_target": "#0x1034af84"
+        },
+        {
+          "z7_callsite": "0x1016a180",
+          "z6_callsite": "0x1016a6e0",
+          "z7_target": "#0x101651ca",
+          "z6_target": "#0x1016573a"
+        }
+      ],
+      "z7_block_sha256": "f2ecbf6f3106023522ab2aa4921f688eefccec2fcb0e9b41f46cdd3ac428ddeb",
+      "z6_block_sha256": "4bfa0282bce56226ebce5bf1bf66226f4031cc28352f7278750f061acc24a262"
+    },
+    {
+      "name": "preview_shared_return_branch",
+      "z7_va": "0x10169dc4",
+      "z6_va": "0x1016a324",
+      "bytes": 2,
+      "z7_instructions": 1,
+      "z6_instructions": 1,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [],
+      "call_pairs": [],
+      "z7_block_sha256": "ba295f4af402decb4aa35b5846ae8938500018e8e6d6b2cb9e86f5a0faeaad89",
+      "z6_block_sha256": "ba295f4af402decb4aa35b5846ae8938500018e8e6d6b2cb9e86f5a0faeaad89"
+    },
+    {
+      "name": "preview_shared_return",
+      "z7_va": "0x10169856",
+      "z6_va": "0x10169db6",
+      "bytes": 4,
+      "z7_instructions": 1,
+      "z6_instructions": 1,
+      "normalized_equal": true,
+      "byte_identical": true,
+      "differences": [],
+      "literal_pairs": [],
+      "call_pairs": [],
+      "z7_block_sha256": "eaf0da40fe05b4ef52a4fec4d05f04c3449669d45ad668ad6d9d523d0d13df9d",
+      "z6_block_sha256": "eaf0da40fe05b4ef52a4fec4d05f04c3449669d45ad668ad6d9d523d0d13df9d"
+    }
+  ]
+}

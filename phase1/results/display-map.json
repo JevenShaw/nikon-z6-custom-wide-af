@@ -1,0 +1,980 @@
+{
+  "scope": "Read-only static disassembly of original MAIN payloads. No patched firmware, emulation or camera use.",
+  "source_commit": "2f61604fccf77598248c55c9d4c5424b7e6befc3",
+  "inputs": {
+    "z7": {
+      "sha256": "e6df1764323fb1c287159dd3ce1c84ac93c72b96ba6eb09c070295c093fecbff",
+      "size": 33052088,
+      "base": "0x10020000"
+    },
+    "z6": {
+      "sha256": "2953fe932d00d160d9794d8dea0625aeaadf9e0cb82aebca37fe4a79e860ec35",
+      "size": 33502840,
+      "base": "0x10020000"
+    }
+  },
+  "hooks": [
+    {
+      "name": "af_display_mode",
+      "z7": "0x1036629c",
+      "z6": "0x10368880",
+      "expected_original_bytes_both": "70b590f8441000240729",
+      "status": "statically_matched",
+      "resumes": [
+        {
+          "z7_thumb": "0x103662a7",
+          "z6_thumb": "0x1036888b",
+          "original_next_8_bytes_equal": true
+        },
+        {
+          "z7_thumb": "0x103662c5",
+          "z6_thumb": "0x103688a9",
+          "original_next_8_bytes_equal": true
+        }
+      ]
+    },
+    {
+      "name": "af_display_position",
+      "z7": "0x10365d74",
+      "z6": "0x10368358",
+      "expected_original_bytes_both": "e16e91f84430062b08d0",
+      "status": "statically_matched",
+      "resumes": [
+        {
+          "z7_thumb": "0x10365d7f",
+          "z6_thumb": "0x10368363",
+          "original_next_8_bytes_equal": true
+        },
+        {
+          "z7_thumb": "0x10365d91",
+          "z6_thumb": "0x10368375",
+          "original_next_8_bytes_equal": true
+        }
+      ]
+    },
+    {
+      "name": "af_draw_wide_outline",
+      "z7": "0x10436a24",
+      "z6": "0x104394e0",
+      "expected_original_bytes_both": "d8f8044040463a465946",
+      "status": "statically_matched",
+      "resumes": [
+        {
+          "z7_thumb": "0x10436a31",
+          "z6_thumb": "0x104394ed",
+          "original_next_8_bytes_equal": true
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "prepare_focus_geometry",
+      "z7_thumb": "0x10365543",
+      "z6_thumb": "0x10367b27"
+    },
+    {
+      "name": "clip_focus_rectangles",
+      "z7_thumb": "0x104641f1",
+      "z6_thumb": "0x10465d59"
+    },
+    {
+      "name": "focus_palette_entry",
+      "z7_thumb": "0x1048895b",
+      "z6_thumb": "0x1048b53b"
+    },
+    {
+      "name": "add_focus_outline",
+      "z7_thumb": "0x105245d5",
+      "z6_thumb": "0x105282c5"
+    },
+    {
+      "name": "memzero",
+      "z7_thumb": "0x10170a81",
+      "z6_thumb": "0x10170f2d"
+    }
+  ],
+  "objects": [
+    {
+      "name": "af_display",
+      "z7": "0xa181b7d8",
+      "z6": "0xc181b7d8",
+      "evidence": "Classifier LDR at 10366306/103688EA loads literals 10366458/10368A3C. Same +2 style, +40 display flag and +6C packet pointer accesses in full containing functions."
+    },
+    {
+      "name": "display_packet",
+      "z7": "0xa2367974",
+      "z6": "0xc23514f4",
+      "evidence": "Assembler LDR r4 at 1016B164/1016B6C4 loads literals 1016B1BC/1016B71C; outgoing event is 0x04370001 and r1 is r4."
+    }
+  ],
+  "function_comparisons": [
+    {
+      "name": "af_display_mode",
+      "z7_start": "0x1036629c",
+      "z6_start": "0x10368880",
+      "bytes": 128,
+      "instructions_excluding_inline_data": 54,
+      "same_instruction_bytes": 54,
+      "changed_instruction_bytes": 0,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [
+        [
+          16,
+          24
+        ]
+      ],
+      "direct_call_map": [
+        {
+          "z7_site": "0x10366310",
+          "z6_site": "0x103688f4",
+          "z7_target": "0x10366290",
+          "z6_target": "0x10368874"
+        }
+      ]
+    },
+    {
+      "name": "display_position_owner",
+      "z7_start": "0x10365d00",
+      "z6_start": "0x103682e4",
+      "bytes": 550,
+      "instructions_excluding_inline_data": 215,
+      "same_instruction_bytes": 198,
+      "changed_instruction_bytes": 17,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [
+        [
+          158,
+          168
+        ]
+      ],
+      "direct_call_map": [
+        {
+          "z7_site": "0x10365d06",
+          "z6_site": "0x103682ea",
+          "z7_target": "0x10170944",
+          "z6_target": "0x10170df0"
+        },
+        {
+          "z7_site": "0x10365d12",
+          "z6_site": "0x103682f6",
+          "z7_target": "0x10170a80",
+          "z6_target": "0x10170f2c"
+        },
+        {
+          "z7_site": "0x10365d28",
+          "z6_site": "0x1036830c",
+          "z7_target": "0x10170a1c",
+          "z6_target": "0x10170ec8"
+        },
+        {
+          "z7_site": "0x10365d30",
+          "z6_site": "0x10368314",
+          "z7_target": "0x10365b56",
+          "z6_target": "0x1036813a"
+        },
+        {
+          "z7_site": "0x10365d46",
+          "z6_site": "0x1036832a",
+          "z7_target": "0x10206434",
+          "z6_target": "0x1020832c"
+        },
+        {
+          "z7_site": "0x10365d4e",
+          "z6_site": "0x10368332",
+          "z7_target": "0x102064aa",
+          "z6_target": "0x102083a2"
+        },
+        {
+          "z7_site": "0x10365dea",
+          "z6_site": "0x103683ce",
+          "z7_target": "0x10365968",
+          "z6_target": "0x10367f4c"
+        },
+        {
+          "z7_site": "0x10365e04",
+          "z6_site": "0x103683e8",
+          "z7_target": "0x10170a80",
+          "z6_target": "0x10170f2c"
+        },
+        {
+          "z7_site": "0x10365e0c",
+          "z6_site": "0x103683f0",
+          "z7_target": "0x1036573e",
+          "z6_target": "0x10367d22"
+        },
+        {
+          "z7_site": "0x10365e12",
+          "z6_site": "0x103683f6",
+          "z7_target": "0x10436ec6",
+          "z6_target": "0x10439982"
+        },
+        {
+          "z7_site": "0x10365e1c",
+          "z6_site": "0x10368400",
+          "z7_target": "0x10436ecc",
+          "z6_target": "0x10439988"
+        },
+        {
+          "z7_site": "0x10365e36",
+          "z6_site": "0x1036841a",
+          "z7_target": "0x1036587e",
+          "z6_target": "0x10367e62"
+        },
+        {
+          "z7_site": "0x10365e40",
+          "z6_site": "0x10368424",
+          "z7_target": "0x104065a4",
+          "z6_target": "0x10409234"
+        },
+        {
+          "z7_site": "0x10365e6c",
+          "z6_site": "0x10368450",
+          "z7_target": "0x10401aac",
+          "z6_target": "0x1040472c"
+        },
+        {
+          "z7_site": "0x10365e7a",
+          "z6_site": "0x1036845e",
+          "z7_target": "0x10365542",
+          "z6_target": "0x10367b26"
+        },
+        {
+          "z7_site": "0x10365e92",
+          "z6_site": "0x10368476",
+          "z7_target": "0x1043691c",
+          "z6_target": "0x104393d8"
+        },
+        {
+          "z7_site": "0x10365eaa",
+          "z6_site": "0x1036848e",
+          "z7_target": "0x10401aac",
+          "z6_target": "0x1040472c"
+        },
+        {
+          "z7_site": "0x10365eb0",
+          "z6_site": "0x10368494",
+          "z7_target": "0x102c77c8",
+          "z6_target": "0x102c9580"
+        },
+        {
+          "z7_site": "0x10365ebe",
+          "z6_site": "0x103684a2",
+          "z7_target": "0x10365542",
+          "z6_target": "0x10367b26"
+        },
+        {
+          "z7_site": "0x10365eda",
+          "z6_site": "0x103684be",
+          "z7_target": "0x1043691c",
+          "z6_target": "0x104393d8"
+        },
+        {
+          "z7_site": "0x10365ef2",
+          "z6_site": "0x103684d6",
+          "z7_target": "0x10401aac",
+          "z6_target": "0x1040472c"
+        },
+        {
+          "z7_site": "0x10365f00",
+          "z6_site": "0x103684e4",
+          "z7_target": "0x10365542",
+          "z6_target": "0x10367b26"
+        },
+        {
+          "z7_site": "0x10365f18",
+          "z6_site": "0x103684fc",
+          "z7_target": "0x1043691c",
+          "z6_target": "0x104393d8"
+        },
+        {
+          "z7_site": "0x10365f22",
+          "z6_site": "0x10368506",
+          "z7_target": "0x1017093e",
+          "z6_target": "0x10170dea"
+        }
+      ]
+    },
+    {
+      "name": "display_state_update",
+      "z7_start": "0x10365b56",
+      "z6_start": "0x1036813a",
+      "bytes": 426,
+      "instructions_excluding_inline_data": 171,
+      "same_instruction_bytes": 162,
+      "changed_instruction_bytes": 9,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [
+        [
+          240,
+          246
+        ]
+      ],
+      "direct_call_map": [
+        {
+          "z7_site": "0x10365b6e",
+          "z6_site": "0x10368152",
+          "z7_target": "0x101f50cc",
+          "z6_target": "0x101f6ecc"
+        },
+        {
+          "z7_site": "0x10365b7a",
+          "z6_site": "0x1036815e",
+          "z7_target": "0x101f50e6",
+          "z6_target": "0x101f6ee6"
+        },
+        {
+          "z7_site": "0x10365b84",
+          "z6_site": "0x10368168",
+          "z7_target": "0x10366290",
+          "z6_target": "0x10368874"
+        },
+        {
+          "z7_site": "0x10365bac",
+          "z6_site": "0x10368190",
+          "z7_target": "0x101f50cc",
+          "z6_target": "0x101f6ecc"
+        },
+        {
+          "z7_site": "0x10365bb8",
+          "z6_site": "0x1036819c",
+          "z7_target": "0x101f50e6",
+          "z6_target": "0x101f6ee6"
+        },
+        {
+          "z7_site": "0x10365bc6",
+          "z6_site": "0x103681aa",
+          "z7_target": "0x10365a94",
+          "z6_target": "0x10368078"
+        },
+        {
+          "z7_site": "0x10365bd4",
+          "z6_site": "0x103681b8",
+          "z7_target": "0x101f50cc",
+          "z6_target": "0x101f6ecc"
+        },
+        {
+          "z7_site": "0x10365be0",
+          "z6_site": "0x103681c4",
+          "z7_target": "0x101f50e6",
+          "z6_target": "0x101f6ee6"
+        },
+        {
+          "z7_site": "0x10365c0e",
+          "z6_site": "0x103681f2",
+          "z7_target": "0x10297044",
+          "z6_target": "0x10298be0"
+        },
+        {
+          "z7_site": "0x10365c3c",
+          "z6_site": "0x10368220",
+          "z7_target": "0x10365a94",
+          "z6_target": "0x10368078"
+        },
+        {
+          "z7_site": "0x10365c68",
+          "z6_site": "0x1036824c",
+          "z7_target": "0x104065a4",
+          "z6_target": "0x10409234"
+        },
+        {
+          "z7_site": "0x10365c7c",
+          "z6_site": "0x10368260",
+          "z7_target": "0x10365b2a",
+          "z6_target": "0x1036810e"
+        },
+        {
+          "z7_site": "0x10365c8e",
+          "z6_site": "0x10368272",
+          "z7_target": "0x1036631c",
+          "z6_target": "0x10368900"
+        },
+        {
+          "z7_site": "0x10365c94",
+          "z6_site": "0x10368278",
+          "z7_target": "0x1036629c",
+          "z6_target": "0x10368880"
+        },
+        {
+          "z7_site": "0x10365ca2",
+          "z6_site": "0x10368286",
+          "z7_target": "0x101f50cc",
+          "z6_target": "0x101f6ecc"
+        },
+        {
+          "z7_site": "0x10365ca8",
+          "z6_site": "0x1036828c",
+          "z7_target": "0x10366290",
+          "z6_target": "0x10368874"
+        },
+        {
+          "z7_site": "0x10365cba",
+          "z6_site": "0x1036829e",
+          "z7_target": "0x10366290",
+          "z6_target": "0x10368874"
+        },
+        {
+          "z7_site": "0x10365cd2",
+          "z6_site": "0x103682b6",
+          "z7_target": "0x10366290",
+          "z6_target": "0x10368874"
+        }
+      ]
+    },
+    {
+      "name": "draw_outline_owner",
+      "z7_start": "0x1043691c",
+      "z6_start": "0x104393d8",
+      "bytes": 306,
+      "instructions_excluding_inline_data": 110,
+      "same_instruction_bytes": 93,
+      "changed_instruction_bytes": 17,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [],
+      "direct_call_map": [
+        {
+          "z7_site": "0x1043692c",
+          "z6_site": "0x104393e8",
+          "z7_target": "0x10464528",
+          "z6_target": "0x10466090"
+        },
+        {
+          "z7_site": "0x1043693a",
+          "z6_site": "0x104393f6",
+          "z7_target": "0x10170a80",
+          "z6_target": "0x10170f2c"
+        },
+        {
+          "z7_site": "0x10436944",
+          "z6_site": "0x10439400",
+          "z7_target": "0x10170a80",
+          "z6_target": "0x10170f2c"
+        },
+        {
+          "z7_site": "0x1043694c",
+          "z6_site": "0x10439408",
+          "z7_target": "0x10170a80",
+          "z6_target": "0x10170f2c"
+        },
+        {
+          "z7_site": "0x10436968",
+          "z6_site": "0x10439424",
+          "z7_target": "0x10163d12",
+          "z6_target": "0x1016417a"
+        },
+        {
+          "z7_site": "0x10436982",
+          "z6_site": "0x1043943e",
+          "z7_target": "0x10163d12",
+          "z6_target": "0x1016417a"
+        },
+        {
+          "z7_site": "0x10436998",
+          "z6_site": "0x10439454",
+          "z7_target": "0x104642a0",
+          "z6_target": "0x10465e08"
+        },
+        {
+          "z7_site": "0x104369a4",
+          "z6_site": "0x10439460",
+          "z7_target": "0x10464422",
+          "z6_target": "0x10465f8a"
+        },
+        {
+          "z7_site": "0x104369b2",
+          "z6_site": "0x1043946e",
+          "z7_target": "0x10170a1c",
+          "z6_target": "0x10170ec8"
+        },
+        {
+          "z7_site": "0x104369be",
+          "z6_site": "0x1043947a",
+          "z7_target": "0x101f50cc",
+          "z6_target": "0x101f6ecc"
+        },
+        {
+          "z7_site": "0x104369cc",
+          "z6_site": "0x10439488",
+          "z7_target": "0x101f50e6",
+          "z6_target": "0x101f6ee6"
+        },
+        {
+          "z7_site": "0x104369e0",
+          "z6_site": "0x1043949c",
+          "z7_target": "0x1048895a",
+          "z6_target": "0x1048b53a"
+        },
+        {
+          "z7_site": "0x104369ec",
+          "z6_site": "0x104394a8",
+          "z7_target": "0x10170a80",
+          "z6_target": "0x10170f2c"
+        },
+        {
+          "z7_site": "0x104369f4",
+          "z6_site": "0x104394b0",
+          "z7_target": "0x101f50cc",
+          "z6_target": "0x101f6ecc"
+        },
+        {
+          "z7_site": "0x10436a08",
+          "z6_site": "0x104394c4",
+          "z7_target": "0x10488994",
+          "z6_target": "0x1048b574"
+        },
+        {
+          "z7_site": "0x10436a12",
+          "z6_site": "0x104394ce",
+          "z7_target": "0x104889ac",
+          "z6_target": "0x1048b58c"
+        },
+        {
+          "z7_site": "0x10436a1a",
+          "z6_site": "0x104394d6",
+          "z7_target": "0x104641f0",
+          "z6_target": "0x10465d58"
+        }
+      ]
+    },
+    {
+      "name": "prepare_geometry",
+      "z7_start": "0x10365542",
+      "z6_start": "0x10367b26",
+      "bytes": 508,
+      "instructions_excluding_inline_data": 190,
+      "same_instruction_bytes": 172,
+      "changed_instruction_bytes": 18,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [],
+      "direct_call_map": [
+        {
+          "z7_site": "0x1036556c",
+          "z6_site": "0x10367b50",
+          "z7_target": "0x1036620e",
+          "z6_target": "0x103687f2"
+        },
+        {
+          "z7_site": "0x103655a6",
+          "z6_site": "0x10367b8a",
+          "z7_target": "0x10163d20",
+          "z6_target": "0x10164188"
+        },
+        {
+          "z7_site": "0x103655ae",
+          "z6_site": "0x10367b92",
+          "z7_target": "0x10163abc",
+          "z6_target": "0x10163f24"
+        },
+        {
+          "z7_site": "0x103655bc",
+          "z6_site": "0x10367ba0",
+          "z7_target": "0x103653ee",
+          "z6_target": "0x103679d2"
+        },
+        {
+          "z7_site": "0x103655c6",
+          "z6_site": "0x10367baa",
+          "z7_target": "0x10365318",
+          "z6_target": "0x103678fc"
+        },
+        {
+          "z7_site": "0x103655ce",
+          "z6_site": "0x10367bb2",
+          "z7_target": "0x10163aa8",
+          "z6_target": "0x10163f10"
+        },
+        {
+          "z7_site": "0x103655d6",
+          "z6_site": "0x10367bba",
+          "z7_target": "0x10163ae2",
+          "z6_target": "0x10163f4a"
+        },
+        {
+          "z7_site": "0x103655e8",
+          "z6_site": "0x10367bcc",
+          "z7_target": "0x10170a80",
+          "z6_target": "0x10170f2c"
+        },
+        {
+          "z7_site": "0x103655fa",
+          "z6_site": "0x10367bde",
+          "z7_target": "0x10365364",
+          "z6_target": "0x10367948"
+        },
+        {
+          "z7_site": "0x10365608",
+          "z6_site": "0x10367bec",
+          "z7_target": "0x10365318",
+          "z6_target": "0x103678fc"
+        },
+        {
+          "z7_site": "0x1036561a",
+          "z6_site": "0x10367bfe",
+          "z7_target": "0x10163aa8",
+          "z6_target": "0x10163f10"
+        },
+        {
+          "z7_site": "0x10365624",
+          "z6_site": "0x10367c08",
+          "z7_target": "0x10163ae2",
+          "z6_target": "0x10163f4a"
+        },
+        {
+          "z7_site": "0x1036566a",
+          "z6_site": "0x10367c4e",
+          "z7_target": "0x10163d20",
+          "z6_target": "0x10164188"
+        },
+        {
+          "z7_site": "0x10365688",
+          "z6_site": "0x10367c6c",
+          "z7_target": "0x10163c38",
+          "z6_target": "0x101640a0"
+        },
+        {
+          "z7_site": "0x10365694",
+          "z6_site": "0x10367c78",
+          "z7_target": "0x10163ae2",
+          "z6_target": "0x10163f4a"
+        },
+        {
+          "z7_site": "0x103656a6",
+          "z6_site": "0x10367c8a",
+          "z7_target": "0x10163d20",
+          "z6_target": "0x10164188"
+        },
+        {
+          "z7_site": "0x103656ae",
+          "z6_site": "0x10367c92",
+          "z7_target": "0x10163abc",
+          "z6_target": "0x10163f24"
+        },
+        {
+          "z7_site": "0x103656bc",
+          "z6_site": "0x10367ca0",
+          "z7_target": "0x103653ee",
+          "z6_target": "0x103679d2"
+        },
+        {
+          "z7_site": "0x103656c6",
+          "z6_site": "0x10367caa",
+          "z7_target": "0x10365318",
+          "z6_target": "0x103678fc"
+        },
+        {
+          "z7_site": "0x103656ce",
+          "z6_site": "0x10367cb2",
+          "z7_target": "0x10163aa8",
+          "z6_target": "0x10163f10"
+        },
+        {
+          "z7_site": "0x103656d6",
+          "z6_site": "0x10367cba",
+          "z7_target": "0x10163ae2",
+          "z6_target": "0x10163f4a"
+        },
+        {
+          "z7_site": "0x103656f2",
+          "z6_site": "0x10367cd6",
+          "z7_target": "0x10163d20",
+          "z6_target": "0x10164188"
+        },
+        {
+          "z7_site": "0x103656fa",
+          "z6_site": "0x10367cde",
+          "z7_target": "0x10163abc",
+          "z6_target": "0x10163f24"
+        },
+        {
+          "z7_site": "0x10365708",
+          "z6_site": "0x10367cec",
+          "z7_target": "0x103653ee",
+          "z6_target": "0x103679d2"
+        },
+        {
+          "z7_site": "0x10365712",
+          "z6_site": "0x10367cf6",
+          "z7_target": "0x10365318",
+          "z6_target": "0x103678fc"
+        },
+        {
+          "z7_site": "0x10365724",
+          "z6_site": "0x10367d08",
+          "z7_target": "0x10163aa8",
+          "z6_target": "0x10163f10"
+        },
+        {
+          "z7_site": "0x1036572e",
+          "z6_site": "0x10367d12",
+          "z7_target": "0x10163ae2",
+          "z6_target": "0x10163f4a"
+        }
+      ]
+    },
+    {
+      "name": "clip_rectangles",
+      "z7_start": "0x104641f0",
+      "z6_start": "0x10465d58",
+      "bytes": 176,
+      "instructions_excluding_inline_data": 64,
+      "same_instruction_bytes": 60,
+      "changed_instruction_bytes": 4,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [],
+      "direct_call_map": [
+        {
+          "z7_site": "0x10464200",
+          "z6_site": "0x10465d68",
+          "z7_target": "0x10488986",
+          "z6_target": "0x1048b566"
+        },
+        {
+          "z7_site": "0x10464208",
+          "z6_site": "0x10465d70",
+          "z7_target": "0x1048899e",
+          "z6_target": "0x1048b57e"
+        },
+        {
+          "z7_site": "0x1046421c",
+          "z6_site": "0x10465d84",
+          "z7_target": "0x10488962",
+          "z6_target": "0x1048b542"
+        },
+        {
+          "z7_site": "0x10464290",
+          "z6_site": "0x10465df8",
+          "z7_target": "0x10488974",
+          "z6_target": "0x1048b554"
+        }
+      ]
+    },
+    {
+      "name": "focus_palette",
+      "z7_start": "0x1048895a",
+      "z6_start": "0x1048b53a",
+      "bytes": 8,
+      "instructions_excluding_inline_data": 3,
+      "same_instruction_bytes": 3,
+      "changed_instruction_bytes": 0,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [],
+      "direct_call_map": []
+    },
+    {
+      "name": "add_outline",
+      "z7_start": "0x105245d4",
+      "z6_start": "0x105282c4",
+      "bytes": 58,
+      "instructions_excluding_inline_data": 24,
+      "same_instruction_bytes": 23,
+      "changed_instruction_bytes": 1,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [],
+      "direct_call_map": [
+        {
+          "z7_site": "0x105245f8",
+          "z6_site": "0x105282e8",
+          "z7_target": "0x10170ad4",
+          "z6_target": "0x10170f80"
+        }
+      ]
+    },
+    {
+      "name": "zero_geometry",
+      "z7_start": "0x10170a80",
+      "z6_start": "0x10170f2c",
+      "bytes": 78,
+      "instructions_excluding_inline_data": 28,
+      "same_instruction_bytes": 28,
+      "changed_instruction_bytes": 0,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [],
+      "direct_call_map": []
+    },
+    {
+      "name": "assemble_display_packet",
+      "z7_start": "0x1016b160",
+      "z6_start": "0x1016b6c0",
+      "bytes": 660,
+      "instructions_excluding_inline_data": 192,
+      "same_instruction_bytes": 182,
+      "changed_instruction_bytes": 10,
+      "changed_non_address_instructions": 0,
+      "excluded_inline_data_offsets": [
+        [
+          40,
+          96
+        ]
+      ],
+      "direct_call_map": [
+        {
+          "z7_site": "0x1016b170",
+          "z6_site": "0x1016b6d0",
+          "z7_target": "0x1016468a",
+          "z6_target": "0x10164bfa"
+        },
+        {
+          "z7_site": "0x1016b17e",
+          "z6_site": "0x1016b6de",
+          "z7_target": "0x1017095a",
+          "z6_target": "0x10170e06"
+        },
+        {
+          "z7_site": "0x1016b1c8",
+          "z6_site": "0x1016b728",
+          "z7_target": "0x10170a1c",
+          "z6_target": "0x10170ec8"
+        },
+        {
+          "z7_site": "0x1016b1ce",
+          "z6_site": "0x1016b72e",
+          "z7_target": "0x1017093e",
+          "z6_target": "0x10170dea"
+        },
+        {
+          "z7_site": "0x1016b1d8",
+          "z6_site": "0x1016b738",
+          "z7_target": "0x1017095a",
+          "z6_target": "0x10170e06"
+        },
+        {
+          "z7_site": "0x1016b25c",
+          "z6_site": "0x1016b7bc",
+          "z7_target": "0x10170a1c",
+          "z6_target": "0x10170ec8"
+        },
+        {
+          "z7_site": "0x1016b278",
+          "z6_site": "0x1016b7d8",
+          "z7_target": "0x10170a1c",
+          "z6_target": "0x10170ec8"
+        },
+        {
+          "z7_site": "0x1016b286",
+          "z6_site": "0x1016b7e6",
+          "z7_target": "0x10169dc6",
+          "z6_target": "0x1016a326"
+        },
+        {
+          "z7_site": "0x1016b2a4",
+          "z6_site": "0x1016b804",
+          "z7_target": "0x10169c1c",
+          "z6_target": "0x1016a17c"
+        },
+        {
+          "z7_site": "0x1016b2ba",
+          "z6_site": "0x1016b81a",
+          "z7_target": "0x10170a1c",
+          "z6_target": "0x10170ec8"
+        },
+        {
+          "z7_site": "0x1016b2ea",
+          "z6_site": "0x1016b84a",
+          "z7_target": "0x10170a1c",
+          "z6_target": "0x10170ec8"
+        },
+        {
+          "z7_site": "0x1016b3d4",
+          "z6_site": "0x1016b934",
+          "z7_target": "0x1017093e",
+          "z6_target": "0x10170dea"
+        }
+      ]
+    }
+  ],
+  "packet_fields": [
+    {
+      "name": "mode",
+      "z7_offset": "0x44",
+      "z6_offset": "0x44",
+      "storage": "u8",
+      "status": "layout_preserved_static",
+      "evidence": "frame_state+20 copied by 4C-byte copy into packet+44; classifier reads +44"
+    },
+    {
+      "name": "focus_result",
+      "z7_offset": "0x4c",
+      "z6_offset": "0x4c",
+      "storage": "u8",
+      "status": "layout_preserved_static",
+      "evidence": "frame_state+28 from same copy; display_state_update reads packet+4C"
+    },
+    {
+      "name": "tracking",
+      "z7_offset": "0x55",
+      "z6_offset": "0x55",
+      "storage": "u8",
+      "status": "layout_preserved_static",
+      "evidence": "assembler copies packet+344 byte to packet+55; classifier reads +55"
+    },
+    {
+      "name": "subject_status",
+      "z7_offset": "0x56",
+      "z6_offset": "0x56",
+      "storage": "u8",
+      "status": "layout_preserved_static",
+      "evidence": "assembler copies packet+345 byte to packet+56; classifier reads +56"
+    },
+    {
+      "name": "a4",
+      "z7_offset": "0x5c",
+      "z6_offset": "0x5c",
+      "storage": "u8",
+      "status": "layout_preserved_static",
+      "evidence": "frame_state+38 from same 4C-byte copy; semantic a4 confirmed by producer contract"
+    },
+    {
+      "name": "focus_valid",
+      "z7_offset": "0x7c",
+      "z6_offset": "0x7c",
+      "storage": "u32",
+      "status": "layout_preserved_static",
+      "evidence": "frame_state+58 from same copy; display_state_update reads packet+7C"
+    },
+    {
+      "name": "subject_space",
+      "z7_offset": "0x9c",
+      "z6_offset": "0x9c",
+      "storage": "u16[2]",
+      "status": "layout_preserved_static",
+      "evidence": "assembler creates r8=packet+9C; copies 2B8-byte detector work area; prepare_geometry consumes packet+9C dimensions"
+    },
+    {
+      "name": "subject_box",
+      "z7_offset": "0xa0",
+      "z6_offset": "0xa0",
+      "storage": "i16[4]",
+      "status": "layout_preserved_static",
+      "evidence": "builder(r8,...) copies detector+38 XYXY to result+4; r8=packet+9C; geometry reads packet+A0"
+    },
+    {
+      "name": "targets",
+      "z7_offset": "0x328",
+      "z6_offset": "0x328",
+      "storage": "u32",
+      "status": "layout_preserved_static",
+      "evidence": "builder writes result+28C; result=packet+9C; assembler resets packet+328 if area changed"
+    },
+    {
+      "name": "subjects",
+      "z7_offset": "0x348",
+      "z6_offset": "0x348",
+      "storage": "u32",
+      "status": "layout_preserved_static",
+      "evidence": "builder writes result+2AC; result=packet+9C"
+    }
+  ],
+  "remaining_gaps": [
+    "Static layout/control-flow correspondence does not prove sensor detection, lens focus, AF-C timing or optical accuracy.",
+    "Display source buffer scaling and mode-dependent values still require execution-level validation; no hardcoded sensor-resolution ratio should be introduced.",
+    "Loader relocation, code/data reserve, cache synchronization, veneers and runtime ABI remain separate port work.",
+    "The added outline uses a conservative 42-record guard from Z7 patch; native owner clears a 0x640-byte primary command buffer in both models, but concurrent display behavior is untested."
+  ],
+  "private_evidence_directory": ".private/analysis/display",
+  "frame_roi_bridge": {
+    "z7_instructions": "1016B260..1016B27A",
+    "z6_instructions": "1016B7C0..1016B7DA",
+    "relation": "frame_state+E0 (12 bytes) -> packet+90 (dimensions at +90/+92, XYXY +94..+9A); r8 subsequently set to packet+9C",
+    "scope": "Confirms frame-state E4..EA ROI bridge. Separate frame-state+EC dimension producer is outside display audit."
+  }
+}
